@@ -2,7 +2,7 @@
  "version": "1.0.0",
  "league": "Conquerors of Wraeclast",
  "leagueUrl": "conquerorsofwraeclast",
- "updated": "2026-12-13",
+ "updated": "2026-12-13 02:42",
  "sources": [
   {
    "name": "Maxroll 1.0 起手 BD 排名",
@@ -27,6 +27,22 @@
   {
    "name": "metabot 永久獎勵（1.0）",
    "url": "https://metabot.gg/en/path-of-exile-2/permanent-bonuses"
+  },
+  {
+   "name": "guides-factory 萬兵之主雙手劍（1.0）",
+   "url": "https://guides-factory.com/guides/poe2-master-at-arms-build"
+  },
+  {
+   "name": "guides-factory 決鬥者職業介紹（1.0）",
+   "url": "https://guides-factory.com/guides/poe2-duelist-class-guide"
+  },
+  {
+   "name": "conquestcapped 決鬥者練等（1.0）",
+   "url": "https://conquestcapped.com/guides/path-of-exile-2/duelist-leveling/"
+  },
+  {
+   "name": "ARPG Vault 裂地刃落萬兵之主練等（1.0）",
+   "url": "https://www.poe-vault.com/poe2/duelist/master-at-arms/blade-plunge-leveling-guide"
   },
   {
    "name": "games.gg 第五、六章獎勵",
@@ -184,7 +200,7 @@
      "id": "Gemling Legionnaire",
      "zh": "古靈軍團",
      "tier": "S",
-     "note": "Maxroll 昇華排名 S，但目前沒有專屬 1.0 起手攻略；可先用傭兵爆彈升級路線，之後轉型。"
+     "note": "Maxroll 昇華排名 S，但目前沒有專屬 1.0 起手攻略；可先用傭兵擲彈升級路線，之後轉型。"
     }
    ]
   },
@@ -241,13 +257,13 @@
      "id": "Master at Arms",
      "zh": "萬兵之主",
      "tier": "A",
-     "note": "1.0 新昇華（Maxroll 昇華排名 A）。特色是「自選技能」（三種元素投擲武器技能）與「武器精通」（第三組武器）。目前只有昇華介紹，沒有完整 BD 攻略。"
+     "note": "1.0 新昇華（Maxroll 昇華排名 A），目前天梯人數最多的昇華之一。「成長歲月」可選三種技能，「多重大師」給武器精通，「戰鬥傳統」的卡魯神器給 +200 生命。主流是雙手劍＋「充能斬」或「旋風斬」。"
     },
     {
      "id": "Knight",
      "zh": "斷罪驍騎",
      "tier": "B",
-     "note": "1.0 新昇華。ARPG Meta 列為 A（尚無資料）；有攻略站把旋風斬／斷世者路線列為 S。目前沒有 Maxroll 攻略，建議看 poe.ninja 天梯。"
+     "note": "1.0 新昇華。第一次昇華可拿「尊崇導師」召喚侍從，「鬥旗之主」強化旗幟。天梯上 65% 拿「鬥旗之主」、64% 拿「尊崇導師」，主技能以「充能斬」最多。"
     }
    ]
   },
@@ -729,10 +745,6 @@
    ],
    "supports": [
     {
-     "en": "Blind II",
-     "zh": "致盲II"
-    },
-    {
      "en": "Rakiata's Flow",
      "zh": "萊基亞塔的流動"
     }
@@ -1131,7 +1143,7 @@
     "ARPG Meta": "S"
    },
    "en": "Concoction Pathfinder",
-   "name": "藥劑投擲 追獵者（方向）",
+   "name": "混合物 追獵者（方向）",
    "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
    "patch": "1.0 開服前推測",
    "main": [
@@ -1151,7 +1163,7 @@
    "ascOrder": [],
    "weapon": "",
    "defence": "",
-   "play": "1.0 對藥劑投擲的最大強化：「粉碎混合物」傷害 90–281%（原 70–185%），「爆裂物」100–408% 且範圍更大。",
+   "play": "1.0 對混合物技能的最大強化：「粉碎混合物」傷害 90–281%（原 70–185%），「爆裂物」100–408% 且範圍更大。",
    "pros": [
     "改版數值強化幅度最大"
    ],
@@ -2294,8 +2306,8 @@
    ],
    "supports": [
     {
-     "en": "Accelerated Growth II",
-     "zh": "飛速生長II"
+     "en": "Accelerated Growth",
+     "zh": "飛速生長"
     },
     {
      "en": "Living Lightning",
@@ -2790,7 +2802,7 @@
    ],
    "tier": {},
    "en": "Grenade Mercenary (Leveling)",
-   "name": "爆彈 傭兵（升級路線）",
+   "name": "擲彈 傭兵（升級路線）",
    "url": "https://maxroll.gg/poe2/build-guides/grenade-mercenary-leveling-guide",
    "patch": "1.0",
    "main": [
@@ -2885,8 +2897,8 @@
    ],
    "ascOrder": [],
    "weapon": "十字弓（高物理與火焰傷害）",
-   "defence": "護甲（「霸體」把閃避轉成護甲）、護甲套用至元素傷害、生命、閃光爆彈吸血",
-   "play": "先用閃光爆彈暈眩，再丟爆彈，躲在爆炸牆後面打。智勇軍師、女巫獵人、古靈軍團三種昇華都能用。",
+   "defence": "護甲（「霸體」把閃避轉成護甲）、護甲套用至元素傷害、生命、「閃光擲彈」吸血",
+   "play": "先用「閃光擲彈」暈眩，再丟「爆炸擲彈」，躲在爆炸牆後面打。智勇軍師、女巫獵人、古靈軍團三種昇華都能用。",
    "pros": [
     "新手友善",
     "範圍與打王傷害都強",
@@ -2895,7 +2907,7 @@
    "cons": [
     "長時間打王會缺魔",
     "爆炸特效很刺眼、會掉幀",
-    "1.0 每發爆彈都會消耗一次冷卻"
+    "1.0 每發擲彈都會消耗一次冷卻"
    ],
    "budget": "低",
    "warn": ""
@@ -2980,10 +2992,6 @@
     {
      "en": "Rakiata's Flow",
      "zh": "萊基亞塔的流動"
-    },
-    {
-     "en": "Blind II",
-     "zh": "致盲II"
     }
    ],
    "skills": [
@@ -3204,7 +3212,7 @@
     "Maxroll": "B"
    },
    "en": "Hollow Focus Storm Wave Martial Artist",
-   "name": "風暴之波 武聖",
+   "name": "空無專注 風暴浪湧 武聖",
    "url": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
    "patch": "1.0",
    "main": [
@@ -3312,7 +3320,7 @@
    ],
    "cons": [
     "僧侶前期脆",
-    "風暴之波需要站位",
+    "「風暴浪湧」需要站位",
     "切換武器時「充能長杖」有已知錯誤"
    ],
    "budget": "",
@@ -3443,7 +3451,7 @@
    ],
    "weapon": "升級用十字弓，召喚階段換權杖",
    "defence": "能量護盾／閃避混合、「心靈昇華」、「重裝緩衝」、「召喚惡狼」",
-   "play": "第 5 章前用爆彈，之後轉成召喚：憤怒狂靈與骷髏，最後是瘟疫收割者幽魂。",
+   "play": "第 5 章前用擲彈練等，之後轉成召喚流，逐步換成更強的召喚物。",
    "pros": [
     "傷害非常高",
     "中期很耐打",
@@ -4081,8 +4089,8 @@
    ],
    "supports": [
     {
-     "en": "Accelerated Growth II",
-     "zh": "飛速生長II"
+     "en": "Accelerated Growth",
+     "zh": "飛速生長"
     },
     {
      "en": "Prolonged Duration II",
@@ -4316,36 +4324,482 @@
    "warn": "這是開服前的預覽文章，昇華技能數值尚未確認。"
   },
   {
-   "id": "knight_direction",
+   "id": "maa_charged_slash",
+   "cls": "Duelist",
+   "asc": "Master at Arms",
+   "tags": [
+    "start"
+   ],
+   "tier": {
+    "poe.ninja": "熱門"
+   },
+   "en": "Charged Slash Master at Arms (Two-Hand Sword)",
+   "name": "充能斬 萬兵之主（雙手劍）",
+   "url": "https://guides-factory.com/guides/poe2-master-at-arms-build",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Charged Slash",
+     "zh": "充能斬"
+    },
+    {
+     "en": "Worldcutter",
+     "zh": "滅世天切"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Lightning Attunement",
+     "zh": "閃電同調"
+    },
+    {
+     "en": "Elemental Armament II",
+     "zh": "元素武裝 II"
+    },
+    {
+     "en": "Thrill of the Kill II",
+     "zh": "殺戮渴望II"
+    },
+    {
+     "en": "Rage III",
+     "zh": "盛怒 III"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Life Leech II",
+     "zh": "生命偷取 II"
+    },
+    {
+     "en": "Ancestral Call II",
+     "zh": "先祖怒嚎 II"
+    },
+    {
+     "en": "Heavy Swing",
+     "zh": "沉重揮擊"
+    },
+    {
+     "en": "Brutality II",
+     "zh": "野性殘暴 II"
+    },
+    {
+     "en": "Stun II",
+     "zh": "暈眩 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Bloodied Blade",
+     "zh": "浴血之刃"
+    },
+    {
+     "en": "Sand Scour",
+     "zh": "沙塵斬"
+    },
+    {
+     "en": "Intimidate",
+     "zh": "威嚇"
+    },
+    {
+     "en": "Echoing Strikes",
+     "zh": "迴響打擊"
+    },
+    {
+     "en": "Blood Rage",
+     "zh": "鮮血狂怒"
+    },
+    {
+     "en": "Herald of Thunder",
+     "zh": "閃電之捷"
+    },
+    {
+     "en": "Overwhelming Presence",
+     "zh": "壓倒性的存在"
+    },
+    {
+     "en": "Time of Need",
+     "zh": "緊急時刻"
+    }
+   ],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Formative Years",
+     "zh": "成長歲月"
+    },
+    {
+     "en": "Traditions of Combat",
+     "zh": "戰鬥傳統"
+    },
+    {
+     "en": "Manifold Master",
+     "zh": "多重大師"
+    },
+    {
+     "en": "Lessons in War",
+     "zh": "戰爭教訓"
+    }
+   ],
+   "weapon": "雙手劍（任何自己撿到的雙手劍都能起步，物理或閃電傷害詞綴優先）",
+   "defence": "「戰鬥傳統」選卡魯神器（+200 最大生命，魔力藥劑給予護衛）；「成長歲月」選競技場之血拿吸血；抗性補滿，再堆生命與護甲或閃避",
+   "play": "按住「浴血之刃」進入預備姿態，放開接「充能斬」轉圈射出連鎖閃電清怪。打王：「威嚇」後感電，「沙塵斬」重度暈眩進入沙之姿態，再開「迴響打擊」並引導「滅世天切」。目前天梯萬兵之主有 38% 以「充能斬」為主技能、74% 拿雙手劍。",
+   "pros": [
+    "自己撿的雙手劍就能開荒，不需要傳奇",
+    "打王連段爆發高",
+    "昇華本身給吸血與大量生命，不吃裝備"
+   ],
+   "cons": [
+    "要 2–3 個按鍵的連段",
+    "引導「滅世天切」時要站著不動",
+    "開服前寫的攻略，部分數值未實測"
+   ],
+   "budget": "零預算開荒；武器是最主要的花費",
+   "warn": ""
+  },
+  {
+   "id": "maa_cyclone",
+   "cls": "Duelist",
+   "asc": "Master at Arms",
+   "tags": [
+    "start",
+    "level"
+   ],
+   "tier": {
+    "poe.ninja": "熱門"
+   },
+   "en": "Cyclone & Worldcutter Master at Arms",
+   "name": "旋風斬＋滅世天切 萬兵之主",
+   "url": "https://conquestcapped.com/guides/path-of-exile-2/duelist-leveling/",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Cyclone",
+     "zh": "旋風斬"
+    },
+    {
+     "en": "Worldcutter",
+     "zh": "滅世天切"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Brutality I",
+     "zh": "野性殘暴 I"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Bloodied Blade",
+     "zh": "浴血之刃"
+    },
+    {
+     "en": "Charged Slash",
+     "zh": "充能斬"
+    },
+    {
+     "en": "Earthrend",
+     "zh": "裂地斬"
+    },
+    {
+     "en": "Blade Plunge",
+     "zh": "裂地刃落"
+    },
+    {
+     "en": "Blade Conduit",
+     "zh": "雷刃聚導"
+    },
+    {
+     "en": "Echoing Strikes",
+     "zh": "迴響打擊"
+    },
+    {
+     "en": "Sand Scour",
+     "zh": "沙塵斬"
+    },
+    {
+     "en": "Intimidate",
+     "zh": "威嚇"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Shiversting",
+     "zh": "寒光劍"
+    },
+    {
+     "en": "Horns of Brynden",
+     "zh": "賓登之角"
+    },
+    {
+     "en": "Blackheart",
+     "zh": "幽暗之語"
+    },
+    {
+     "en": "Jarngreipr",
+     "zh": "雅恩格利佩爾"
+    },
+    {
+     "en": "Wanderlust",
+     "zh": "苦行之履"
+    },
+    {
+     "en": "Death Rush",
+     "zh": "亡者呼喚"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Remorseless",
+     "zh": "殘酷無情"
+    },
+    {
+     "en": "Devastation",
+     "zh": "毀滅"
+    },
+    {
+     "en": "Feel no Pain",
+     "zh": "不痛不癢"
+    },
+    {
+     "en": "Battle Dance",
+     "zh": "戰舞"
+    },
+    {
+     "en": "Colossal Weapon",
+     "zh": "巨無霸武器"
+    },
+    {
+     "en": "Ripping Blade",
+     "zh": "撕裂之刃"
+    },
+    {
+     "en": "Crushing Verdict",
+     "zh": "毀滅裁決"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Manifold Master",
+     "zh": "多重大師"
+    },
+    {
+     "en": "Formative Years",
+     "zh": "成長歲月"
+    },
+    {
+     "en": "Traditions of Combat",
+     "zh": "戰鬥傳統"
+    },
+    {
+     "en": "Defensive Styles",
+     "zh": "防禦架勢"
+    }
+   ],
+   "weapon": "第一組雙持單手劍放「旋風斬」清圖，第二組雙手劍放「滅世天切」打王；5 等就能用傳奇雙手劍「寒光劍」提早拿到極地冰旋",
+   "defence": "裝備堆生命與抗性，升級藥劑；沒有特別的防禦機制",
+   "play": "前期用「浴血之刃」接「充能斬」，22 等左右換「旋風斬」清圖。打王連段：「沙塵斬」、「威嚇」、「迴響打擊」，最後「滅世天切」。目前天梯萬兵之主有 35% 以「旋風斬」為主技能。",
+   "pros": [
+    "清圖與打王分開兩組武器，各自發揮",
+    "低等傳奇就能提早成形",
+    "可以選萬兵之主或斷罪驍騎"
+   ],
+   "cons": [
+    "「野性殘暴 I」會讓元素傷害減半，元素地面的「旋風斬」不要用",
+    "「迴響打擊」冷卻很長",
+    "這是劇情練等攻略，沒有後期內容"
+   ],
+   "budget": "零預算；前期傳奇都很便宜",
+   "warn": ""
+  },
+  {
+   "id": "maa_blade_plunge",
+   "cls": "Duelist",
+   "asc": "Master at Arms",
+   "tags": [
+    "level"
+   ],
+   "tier": {},
+   "en": "Blade Plunge Master at Arms (Leveling)",
+   "name": "裂地刃落 萬兵之主（練等）",
+   "url": "https://www.poe-vault.com/poe2/duelist/master-at-arms/blade-plunge-leveling-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Charged Slash",
+     "zh": "充能斬"
+    },
+    {
+     "en": "Blade Plunge",
+     "zh": "裂地刃落"
+    }
+   ],
+   "supports": [],
+   "skills": [
+    {
+     "en": "Bloodied Blade",
+     "zh": "浴血之刃"
+    },
+    {
+     "en": "Sand Scour",
+     "zh": "沙塵斬"
+    },
+    {
+     "en": "Earthrend",
+     "zh": "裂地斬"
+    },
+    {
+     "en": "Blade Conduit",
+     "zh": "雷刃聚導"
+    },
+    {
+     "en": "Worldcutter",
+     "zh": "滅世天切"
+    },
+    {
+     "en": "Herald of Ash",
+     "zh": "灰燼之捷"
+    }
+   ],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Formative Years",
+     "zh": "成長歲月"
+    },
+    {
+     "en": "Defensive Styles",
+     "zh": "防禦架勢"
+    }
+   ],
+   "weapon": "劍（物理或閃電點傷優先），鑲嵌鐵符文或風暴符文",
+   "defence": "護甲／閃避底材，「防禦架勢」拿偏斜與狂怒球；元素抗性補到 75%，堆生命與暈眩門檻",
+   "play": "按住「浴血之刃」進入預備姿態，放開接「充能斬」清怪，穿插「沙塵斬」致盲並進入沙之姿態。打王：「裂地斬」後引導「裂地刃落」，第三章加「雷刃聚導」，第四章加「滅世天切」。",
+   "pros": [
+    "沙盤範圍清怪強",
+    "爆發傷害高"
+   ],
+   "cons": [
+    "要管理姿態與連段",
+    "攻略還在更新，第五、六章與輔助寶石尚未完成"
+   ],
+   "budget": "零預算",
+   "warn": ""
+  },
+  {
+   "id": "knight_charged_slash",
    "cls": "Duelist",
    "asc": "Knight",
    "tags": [
-    "theory"
+    "start"
    ],
    "tier": {
-    "ARPG Meta": "A"
+    "poe.ninja": "熱門"
    },
-   "en": "Knight Duelist",
-   "name": "斷罪驍騎（方向）",
-   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
-   "patch": "1.0 開服前推測",
-   "main": [],
-   "supports": [],
-   "skills": [],
+   "en": "Charged Slash & Squire Knight",
+   "name": "充能斬＋侍從 斷罪驍騎",
+   "url": "https://guides-factory.com/guides/poe2-duelist-class-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Charged Slash",
+     "zh": "充能斬"
+    },
+    {
+     "en": "Cyclone",
+     "zh": "旋風斬"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Lightning Attunement",
+     "zh": "閃電同調"
+    },
+    {
+     "en": "Elemental Armament II",
+     "zh": "元素武裝 II"
+    },
+    {
+     "en": "Rapid Attacks I",
+     "zh": "疾速攻擊 I"
+    },
+    {
+     "en": "Rage I",
+     "zh": "盛怒 I"
+    },
+    {
+     "en": "Magnified Area I",
+     "zh": "增幅光環 I"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Summon Squire",
+     "zh": "召喚侍從"
+    },
+    {
+     "en": "War Banner",
+     "zh": "戰爭之旗"
+    },
+    {
+     "en": "Bloodied Blade",
+     "zh": "浴血之刃"
+    },
+    {
+     "en": "Sand Scour",
+     "zh": "沙塵斬"
+    },
+    {
+     "en": "Intimidate",
+     "zh": "威嚇"
+    },
+    {
+     "en": "Earthrend",
+     "zh": "裂地斬"
+    },
+    {
+     "en": "Worldcutter",
+     "zh": "滅世天切"
+    }
+   ],
    "uniques": [],
    "notables": [],
-   "ascOrder": [],
-   "weapon": "",
-   "defence": "",
-   "play": "1.0 全新昇華，沒有任何資料。有攻略站把旋風斬清圖＋重擊姿態打王的路線列為 S。決鬥者目前是 poe.ninja 天梯人數最多的職業。",
+   "ascOrder": [
+    {
+     "en": "Esteemed Mentor",
+     "zh": "尊崇導師"
+    },
+    {
+     "en": "Bannerlord",
+     "zh": "鬥旗之主"
+    },
+    {
+     "en": "Glorious Entrance",
+     "zh": "榮耀登場"
+    },
+    {
+     "en": "Honourbound",
+     "zh": "榮譽附體"
+    }
+   ],
+   "weapon": "雙手劍（天梯斷罪驍騎 72% 拿雙手劍）",
+   "defence": "靠「召喚侍從」侍從分擔仇恨與傷害，「戰爭之旗」提供增益；裝備堆生命、抗性與護甲",
+   "play": "第一次昇華拿「尊崇導師」召喚侍從，前期由侍從扛怪。主技能同樣是「浴血之刃」接「充能斬」，之後可加「旋風斬」清圖。天梯斷罪驍騎有 58% 以「充能斬」為主技能，82% 帶「戰爭之旗」，64% 帶侍從。",
    "pros": [
-    "天梯最熱門的職業"
+    "侍從讓前期非常好帶",
+    "昇華節點都已確認",
+    "天梯上的主流玩法，資料多"
    ],
    "cons": [
-    "沒有完整攻略"
+    "移動快時侍從會跟不上",
+    "格擋招架路線會拖慢清圖",
+    "按鍵較多"
    ],
-   "budget": "",
-   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+   "budget": "零預算開荒；武器是最主要的花費",
+   "warn": "這份攻略是職業介紹，沒有寫完整的輔助寶石；輔助寶石取自 poe.ninja 天梯斷罪驍騎最常用的組合。"
   }
  ],
  "campaign": [
