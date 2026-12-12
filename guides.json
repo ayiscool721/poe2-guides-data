@@ -1,0 +1,4594 @@
+{
+ "version": "1.0.0",
+ "league": "Conquerors of Wraeclast",
+ "leagueUrl": "conquerorsofwraeclast",
+ "updated": "2026-12-13",
+ "sources": [
+  {
+   "name": "Maxroll 1.0 起手 BD 排名",
+   "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+  },
+  {
+   "name": "Maxroll 1.0 昇華排名",
+   "url": "https://maxroll.gg/poe2/tierlists/league-starter-ascendancy-tier-list"
+  },
+  {
+   "name": "Maxroll BD 攻略列表",
+   "url": "https://maxroll.gg/poe2/build-guides"
+  },
+  {
+   "name": "ARPG Meta 1.0 BD 方向",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/"
+  },
+  {
+   "name": "流亡2編年史 任務",
+   "url": "https://poe2db.tw/tw/Quest"
+  },
+  {
+   "name": "metabot 永久獎勵（1.0）",
+   "url": "https://metabot.gg/en/path-of-exile-2/permanent-bonuses"
+  },
+  {
+   "name": "games.gg 第五、六章獎勵",
+   "url": "https://games.gg/path-of-exile-2/guides/path-of-exile-2-act-5-and-6-bosses-and-rewards/"
+  },
+  {
+   "name": "poe.ninja 天梯 BD",
+   "url": "https://poe.ninja/zh-tw/poe2/builds"
+  }
+ ],
+ "classes": [
+  {
+   "id": "Warrior",
+   "zh": "戰士",
+   "attr": "力量",
+   "asc": [
+    {
+     "id": "Titan",
+     "zh": "泰坦",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Warbringer",
+     "zh": "戰爭使者",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Smith of Kitava",
+     "zh": "奇塔弗工匠",
+     "tier": "B",
+     "note": "1.0 尚無專屬攻略。ARPG Meta 把「圖騰＋格擋戰士」列為 S（1.0 新增 37 個圖騰天賦、具現武器傷害 +50%），奇塔弗工匠與戰爭使者都適用，但還沒有天梯資料驗證。"
+    }
+   ]
+  },
+  {
+   "id": "Ranger",
+   "zh": "遊俠",
+   "attr": "敏捷",
+   "asc": [
+    {
+     "id": "Deadeye",
+     "zh": "銳眼",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Pathfinder",
+     "zh": "追獵者",
+     "tier": "S",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "Huntress",
+   "zh": "女獵人",
+   "attr": "力量／敏捷",
+   "asc": [
+    {
+     "id": "Amazon",
+     "zh": "亞馬遜",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Spirit Walker",
+     "zh": "魂靈行者",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Ritualist",
+     "zh": "儀式行者",
+     "tier": "A",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "Witch",
+   "zh": "女巫",
+   "attr": "智慧",
+   "asc": [
+    {
+     "id": "Infernalist",
+     "zh": "獄火師",
+     "tier": "B",
+     "note": ""
+    },
+    {
+     "id": "Blood Mage",
+     "zh": "血法師",
+     "tier": "C",
+     "note": "1.0 尚無專屬攻略。ARPG Meta 建議以流血弓為目標（A 級方向），前期先用「靈魂吸取」＋「瘟疫」升級再轉型。"
+    },
+    {
+     "id": "Lich",
+     "zh": "巫妖",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Abyssal Lich",
+     "zh": "深淵妖巫",
+     "tier": "",
+     "note": "1.0 新昇華（女巫第四個昇華），目前沒有任何攻略或天梯資料，建議等 poe.ninja 天梯累積後再參考。"
+    }
+   ]
+  },
+  {
+   "id": "Sorceress",
+   "zh": "女術者",
+   "attr": "智慧",
+   "asc": [
+    {
+     "id": "Stormweaver",
+     "zh": "風暴編織者",
+     "tier": "B",
+     "note": ""
+    },
+    {
+     "id": "Chronomancer",
+     "zh": "時空幻術師",
+     "tier": "D",
+     "note": "Maxroll 1.0 昇華排名 D，目前沒有 1.0 攻略。"
+    },
+    {
+     "id": "Disciple of Varashta",
+     "zh": "瓦拉什塔門徒",
+     "tier": "A",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "Mercenary",
+   "zh": "傭兵",
+   "attr": "力量／敏捷",
+   "asc": [
+    {
+     "id": "Tactician",
+     "zh": "智勇軍師",
+     "tier": "S",
+     "note": ""
+    },
+    {
+     "id": "Witchhunter",
+     "zh": "女巫獵人",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Gemling Legionnaire",
+     "zh": "古靈軍團",
+     "tier": "S",
+     "note": "Maxroll 昇華排名 S，但目前沒有專屬 1.0 起手攻略；可先用傭兵爆彈升級路線，之後轉型。"
+    }
+   ]
+  },
+  {
+   "id": "Monk",
+   "zh": "僧侶",
+   "attr": "敏捷／智慧",
+   "asc": [
+    {
+     "id": "Martial Artist",
+     "zh": "武聖",
+     "tier": "S",
+     "note": ""
+    },
+    {
+     "id": "Invoker",
+     "zh": "祈靈者",
+     "tier": "C",
+     "note": "Maxroll 1.0 昇華排名 C，只有升級用攻略。"
+    },
+    {
+     "id": "Acolyte of Chayula",
+     "zh": "夏烏拉侍僧",
+     "tier": "S",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "Druid",
+   "zh": "德魯伊",
+   "attr": "力量／智慧",
+   "asc": [
+    {
+     "id": "Oracle",
+     "zh": "天啟先知",
+     "tier": "A",
+     "note": ""
+    },
+    {
+     "id": "Shaman",
+     "zh": "狂徒薩滿",
+     "tier": "A",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "Duelist",
+   "zh": "決鬥者",
+   "attr": "力量／敏捷",
+   "asc": [
+    {
+     "id": "Master at Arms",
+     "zh": "萬兵之主",
+     "tier": "A",
+     "note": "1.0 新昇華（Maxroll 昇華排名 A）。特色是「自選技能」（三種元素投擲武器技能）與「武器精通」（第三組武器）。目前只有昇華介紹，沒有完整 BD 攻略。"
+    },
+    {
+     "id": "Knight",
+     "zh": "斷罪驍騎",
+     "tier": "B",
+     "note": "1.0 新昇華。ARPG Meta 列為 A（尚無資料）；有攻略站把旋風斬／斷世者路線列為 S。目前沒有 Maxroll 攻略，建議看 poe.ninja 天梯。"
+    }
+   ]
+  },
+  {
+   "id": "Shadow",
+   "zh": "暗影刺客",
+   "attr": "敏捷／智慧",
+   "asc": [
+    {
+     "id": "Assassin",
+     "zh": "刺客",
+     "tier": "B",
+     "note": "1.0 新昇華（Maxroll 昇華排名 B）。核心是連殺機制（「死神之觸」、「魂魄蒐集者」、「普洛斯彼羅之刃」）與隱匿／黑暗節點。升級可參考下方「匕首暗影刺客」路線。"
+    },
+    {
+     "id": "Infiltrator",
+     "zh": "潛伏者",
+     "tier": "S",
+     "note": "1.0 新昇華（Maxroll 昇華排名 S，目前天梯人數第二多）。陷阱流派，下方的陷阱 BD 是開服前的預覽，數值未經驗證。"
+    }
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "id": "warbringer_shield_wall",
+   "cls": "Warrior",
+   "asc": "Warbringer",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "S",
+    "ARPG Meta": "S"
+   },
+   "en": "Shield Wall Warbringer",
+   "name": "盾牆 戰爭使者",
+   "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Shield Wall",
+     "zh": "盾牆"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Ahn's Citadel",
+     "zh": "漢恩的城塞"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Daresso's Passion",
+     "zh": "德瑞索的熱情"
+    },
+    {
+     "en": "Concentrated Area",
+     "zh": "集中範圍"
+    },
+    {
+     "en": "Close Combat II",
+     "zh": "近身戰 II"
+    },
+    {
+     "en": "Lifetap",
+     "zh": "活栓"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Fortifying Cry",
+     "zh": "堅韌之吼"
+    },
+    {
+     "en": "Infernal Cry",
+     "zh": "煉獄戰吼"
+    },
+    {
+     "en": "Sunder",
+     "zh": "大地震擊"
+    },
+    {
+     "en": "Leap Slam",
+     "zh": "躍擊"
+    },
+    {
+     "en": "Shield Charge",
+     "zh": "重盾衝鋒"
+    },
+    {
+     "en": "War Banner",
+     "zh": "戰爭之旗"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Thrillsteel",
+     "zh": "顫慄之鋼"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Answered Call",
+     "zh": "先祖之引"
+    },
+    {
+     "en": "Warcaller's Bellow",
+     "zh": "戰爭之哮"
+    },
+    {
+     "en": "Anvil's Weight",
+     "zh": "沉砧之勢"
+    },
+    {
+     "en": "Imploding Impacts",
+     "zh": "碎猛之擊"
+    },
+    {
+     "en": "Jade Heritage",
+     "zh": "玉石之護"
+    }
+   ],
+   "weapon": "盾牌（以高護甲為優先），第二組武器專放戰吼",
+   "defence": "高護甲（護甲同時套用至元素傷害）、「堅韌之吼」提供守衛、抗性補滿 75%",
+   "play": "用「盾牆」製造裂縫，再用其他技能引爆，屍體也能一起炸。",
+   "pros": [
+    "裝備好湊，不需要傳奇",
+    "低預算就有不錯的傷害與速度",
+    "可以引爆屍體"
+   ],
+   "cons": [
+    "前期出招動作偏慢",
+    "極後期的成長上限較低"
+   ],
+   "budget": "低",
+   "warn": ""
+  },
+  {
+   "id": "titan_shield_wall",
+   "cls": "Warrior",
+   "asc": "Titan",
+   "tags": [
+    "end"
+   ],
+   "tier": {
+    "ARPG Meta": "A"
+   },
+   "en": "Shield Wall Titan (Endgame)",
+   "name": "盾牆 泰坦（後期）",
+   "url": "https://maxroll.gg/poe2/build-guides/shield-wall-titan-endgame-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Shield Wall",
+     "zh": "盾牆"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Ahn's Citadel",
+     "zh": "漢恩的城塞"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Enraged Warcry II",
+     "zh": "激怒戰吼 II"
+    },
+    {
+     "en": "Raging Cry",
+     "zh": "憤怒戰吼"
+    },
+    {
+     "en": "Daresso's Passion",
+     "zh": "德瑞索的熱情"
+    },
+    {
+     "en": "Concentrated Area",
+     "zh": "集中範圍"
+    },
+    {
+     "en": "Close Combat II",
+     "zh": "近身戰 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Ferocious Roar",
+     "zh": "兇猛怒吼"
+    },
+    {
+     "en": "Infernal Cry",
+     "zh": "煉獄戰吼"
+    },
+    {
+     "en": "Sunder",
+     "zh": "大地震擊"
+    },
+    {
+     "en": "Leap Slam",
+     "zh": "躍擊"
+    },
+    {
+     "en": "Shield Charge",
+     "zh": "重盾衝鋒"
+    },
+    {
+     "en": "War Banner",
+     "zh": "戰爭之旗"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Thrillsteel",
+     "zh": "顫慄之鋼"
+    },
+    {
+     "en": "Constricting Command",
+     "zh": "限制之令"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Colossal Capacity",
+     "zh": "巨量承載"
+    },
+    {
+     "en": "Hulking Form",
+     "zh": "壓倒性的身姿"
+    },
+    {
+     "en": "Stone Skin",
+     "zh": "頑石鋼膚"
+    },
+    {
+     "en": "Mysterious Lineage",
+     "zh": "神秘血脈"
+    }
+   ],
+   "weapon": "盾牌（第一組武器），第二組武器放戰吼",
+   "defence": "以胸甲為主的高護甲、裝備上的「護甲套用至元素傷害」、戰吼回復與守衛、抗性 75%",
+   "play": "先放「煉獄戰吼」強化，「盾牆」與「兇猛怒吼」交替使用，破甲後用「大地震擊」收尾。",
+   "pros": [
+    "防禦非常好",
+    "裝備好湊",
+    "低預算傷害就不錯"
+   ],
+   "cons": [
+    "前期動作慢",
+    "極後期成長較有限"
+   ],
+   "budget": "低",
+   "warn": ""
+  },
+  {
+   "id": "titan_boneshatter",
+   "cls": "Warrior",
+   "asc": "Titan",
+   "tags": [
+    "start",
+    "level"
+   ],
+   "tier": {
+    "Maxroll": "C"
+   },
+   "en": "Boneshatter Titan",
+   "name": "碎骨 泰坦",
+   "url": "https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Boneshatter",
+     "zh": "碎骨"
+    },
+    {
+     "en": "Leap Slam",
+     "zh": "躍擊"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Brink I",
+     "zh": "邊緣 I"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Window of Opportunity I",
+     "zh": "機會之窗 I"
+    },
+    {
+     "en": "Fire Infusion",
+     "zh": "火焰灌注"
+    },
+    {
+     "en": "Lifetap",
+     "zh": "活栓"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Earthshatter",
+     "zh": "碎地重擊"
+    },
+    {
+     "en": "Hammer of the Gods",
+     "zh": "眾神之錘"
+    },
+    {
+     "en": "Infernal Cry",
+     "zh": "煉獄戰吼"
+    },
+    {
+     "en": "Seismic Cry",
+     "zh": "裂地戰吼"
+    },
+    {
+     "en": "Perfect Strike",
+     "zh": "完美打擊"
+    },
+    {
+     "en": "Shockwave Totem",
+     "zh": "震波圖騰"
+    },
+    {
+     "en": "Herald of Ash",
+     "zh": "灰燼之捷"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Olrovasara",
+     "zh": "歐洛瓦沙拉"
+    },
+    {
+     "en": "Surefooted Sigil",
+     "zh": "穩健印記"
+    },
+    {
+     "en": "Constricting Command",
+     "zh": "限制之令"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Stone Skin",
+     "zh": "頑石鋼膚"
+    },
+    {
+     "en": "Hulking Form",
+     "zh": "壓倒性的身姿"
+    },
+    {
+     "en": "Earthbreaker",
+     "zh": "地破"
+    }
+   ],
+   "weapon": "劇情用雙手錘；之後第一組單手錘＋盾牌，第二組雙手錘",
+   "defence": "胸甲護甲、格擋、翻滾閃避與藥劑",
+   "play": "用「躍擊」跳進怪群讓敵人進入可被暈眩狀態，再用「碎骨」打爆。",
+   "pros": [
+    "清怪與打王的暈眩都很強",
+    "不需要傳奇",
+    "SSF、專家模式都能玩"
+   ],
+   "cons": [
+    "一定要學會取消出招動作",
+    "打完一群怪之後的空檔比較危險"
+   ],
+   "budget": "低",
+   "warn": ""
+  },
+  {
+   "id": "warbringer_boneshatter",
+   "cls": "Warrior",
+   "asc": "Warbringer",
+   "tags": [
+    "start",
+    "level"
+   ],
+   "tier": {},
+   "en": "Boneshatter Warbringer",
+   "name": "碎骨 戰爭使者",
+   "url": "https://maxroll.gg/poe2/build-guides/boneshatter-warbringer-leveling-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Boneshatter",
+     "zh": "碎骨"
+    }
+   ],
+   "supports": [],
+   "skills": [
+    {
+     "en": "Leap Slam",
+     "zh": "躍擊"
+    }
+   ],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "錘",
+   "defence": "",
+   "play": "與碎骨泰坦相同的打法，改用戰爭使者昇華。Maxroll 有攻略但沒有排名。",
+   "pros": [],
+   "cons": [],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "warrior_totem_block",
+   "cls": "Warrior",
+   "asc": "Smith of Kitava",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "S"
+   },
+   "en": "Totem & Block Warrior",
+   "name": "圖騰＋格擋 戰士（方向）",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
+   "patch": "1.0 開服前推測",
+   "main": [],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "",
+   "defence": "格擋",
+   "play": "1.0 新增 37 個圖騰天賦，具現武器傷害提高 50%。ARPG Meta 列為 S 級方向，奇塔弗工匠與戰爭使者都適用。",
+   "pros": [
+    "1.0 圖騰大幅強化"
+   ],
+   "cons": [
+    "沒有天梯資料驗證",
+    "沒有完整攻略"
+   ],
+   "budget": "",
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+  },
+  {
+   "id": "deadeye_ice_shot",
+   "cls": "Ranger",
+   "asc": "Deadeye",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A",
+    "ARPG Meta": "S"
+   },
+   "en": "Ice Shot Deadeye",
+   "name": "冰霜射擊 銳眼",
+   "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Ice Shot",
+     "zh": "冰霜射擊"
+    },
+    {
+     "en": "Snipe",
+     "zh": "狙擊"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Blind II",
+     "zh": "致盲II"
+    },
+    {
+     "en": "Rakiata's Flow",
+     "zh": "萊基亞塔的流動"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Wind Dancer",
+     "zh": "風魔舞者"
+    },
+    {
+     "en": "Tornado Shot",
+     "zh": "龍捲射擊"
+    },
+    {
+     "en": "Escape Shot",
+     "zh": "逃脫之矢"
+    },
+    {
+     "en": "Ice-Tipped Arrows",
+     "zh": "冰鏃箭矢"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Barrage",
+     "zh": "彈幕"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Hyrri's Ire",
+     "zh": "西里的戰衣"
+    },
+    {
+     "en": "Cadiro's Gambit",
+     "zh": "卡迪羅的詭計"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Heavy Frost",
+     "zh": "厚重冰霜"
+    },
+    {
+     "en": "Killer Instinct",
+     "zh": "殺手本能"
+    },
+    {
+     "en": "Zarokh's Gift",
+     "zh": "澤洛克之贈"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Gathering Winds",
+     "zh": "集風"
+    },
+    {
+     "en": "Mirage Deadeye",
+     "zh": "幻影銳眼"
+    },
+    {
+     "en": "Point Blank",
+     "zh": "零點射擊"
+    },
+    {
+     "en": "Endless Munitions",
+     "zh": "無限彈藥"
+    }
+   ],
+   "weapon": "弓（第一組放冰霜射擊，第二組放狙擊）",
+   "defence": "閃避＋偏斜、「西里的戰衣」、「風魔舞者」、把敵人冰凍住",
+   "play": "「冰霜射擊」的冰霜碎片快速清圖，遇到被冰凍的王再用「狙擊」打出大傷害。",
+   "pros": [
+    "速度快、清圖好",
+    "單體傷害夠",
+    "大部分傷害都能閃掉",
+    "新手友善"
+   ],
+   "cons": [
+    "狙擊需要抓時機",
+    "怕持續傷害"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "deadeye_lightning_arrow",
+   "cls": "Ranger",
+   "asc": "Deadeye",
+   "tags": [
+    "start",
+    "level"
+   ],
+   "tier": {
+    "Maxroll": "B",
+    "ARPG Meta": "B"
+   },
+   "en": "Lightning Arrow Deadeye",
+   "name": "閃電箭矢 銳眼",
+   "url": "https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Lightning Arrow",
+     "zh": "閃電箭矢"
+    }
+   ],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "弓",
+   "defence": "閃避",
+   "play": "經典的閃電箭清圖路線。另有獨立的升級攻略。",
+   "pros": [
+    "清圖範圍大"
+   ],
+   "cons": [
+    "比冰霜射擊需要更多裝備投資（ARPG Meta）"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "deadeye_glacial_lance",
+   "cls": "Ranger",
+   "asc": "Deadeye",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Glacial Lance Deadeye",
+   "name": "冰川之槍 銳眼",
+   "url": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Glacial Lance",
+     "zh": "冰川之槍"
+    },
+    {
+     "en": "Barrage",
+     "zh": "彈幕"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Frost Nexus",
+     "zh": "冰霜匯聚"
+    },
+    {
+     "en": "Charged Mark",
+     "zh": "蓄電印記"
+    },
+    {
+     "en": "Refraction II",
+     "zh": "折射 II"
+    },
+    {
+     "en": "Khatal's Rejuvenation",
+     "zh": "卡塔爾的恢復"
+    },
+    {
+     "en": "Rakiata's Flow",
+     "zh": "萊基亞塔的流動"
+    },
+    {
+     "en": "Vitality II",
+     "zh": "活力 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Twister",
+     "zh": "旋風"
+    },
+    {
+     "en": "Whirling Slash",
+     "zh": "迴旋斬"
+    },
+    {
+     "en": "Parry",
+     "zh": "招架"
+    },
+    {
+     "en": "Fangs of Frost",
+     "zh": "刺骨寒冰"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Ice-Tipped Arrows",
+     "zh": "冰鏃箭矢"
+    },
+    {
+     "en": "Pounce",
+     "zh": "猛撲"
+    },
+    {
+     "en": "Mirage Deadeye",
+     "zh": "幻影銳眼"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Idol of Eramir",
+     "zh": "艾米爾魔偶"
+    },
+    {
+     "en": "Valako's Roar",
+     "zh": "瓦拉庫之吼"
+    },
+    {
+     "en": "Olroth's Conviction",
+     "zh": "奧爾羅斯的信念"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Thaumaturgic Generator",
+     "zh": "奇術發動機"
+    },
+    {
+     "en": "Subterfuge Mask",
+     "zh": "欺詐面具"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Mirage Deadeye",
+     "zh": "幻影銳眼"
+    },
+    {
+     "en": "Gathering Winds",
+     "zh": "集風"
+    },
+    {
+     "en": "Called Shots",
+     "zh": "預告射擊"
+    },
+    {
+     "en": "Avidity",
+     "zh": "貪慾"
+    }
+   ],
+   "weapon": "長矛（後期目標阿可亞長矛），副手魔符",
+   "defence": "閃避、能量護盾、偏斜、「鬼魂之舞」、冰凍敵人",
+   "play": "用冰凍與幻影清全畫面，打王時「彈幕」搭配「冰川之槍」。",
+   "pros": [
+    "清圖速度快",
+    "打王傷害不錯"
+   ],
+   "cons": [
+    "不適合硬吃王的攻擊",
+    "需要後期裝備"
+   ],
+   "budget": "",
+   "warn": "攻略作者註明後期內容與新天賦樹仍在更新中。"
+  },
+  {
+   "id": "pathfinder_poisonburst",
+   "cls": "Ranger",
+   "asc": "Pathfinder",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Poisonburst Arrow Pathfinder",
+   "name": "毒爆箭矢 追獵者",
+   "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Poisonburst Arrow",
+     "zh": "毒爆箭矢"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Bursting Plague",
+     "zh": "爆裂瘟疫"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Plague",
+     "zh": "瘟疫之捷"
+    },
+    {
+     "en": "Gas Arrow",
+     "zh": "毒氣箭矢"
+    },
+    {
+     "en": "Toxic Growth",
+     "zh": "毒素植栽"
+    },
+    {
+     "en": "Vine Arrow",
+     "zh": "藤蔓箭矢"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Wind Dancer",
+     "zh": "風魔舞者"
+    },
+    {
+     "en": "Ghost Dance",
+     "zh": "鬼魂之舞"
+    },
+    {
+     "en": "Withering Presence",
+     "zh": "凋零光環"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Plaguefinger",
+     "zh": "瘟疫之指"
+    },
+    {
+     "en": "Cadiro's Gambit",
+     "zh": "卡迪羅的詭計"
+    },
+    {
+     "en": "Darkness Enthroned",
+     "zh": "夜惡降臨"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Subterfuge Mask",
+     "zh": "欺詐面具"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Overwhelming Toxicity",
+     "zh": "懾人劇毒"
+    },
+    {
+     "en": "Acidic Concoction",
+     "zh": "酸性靈藥"
+    },
+    {
+     "en": "Relentless Pursuit",
+     "zh": "無情追獵"
+    },
+    {
+     "en": "Running Assault",
+     "zh": "衝刺突擊"
+    }
+   ],
+   "weapon": "高物理傷害的弓（推薦「瘟疫之指」）",
+   "defence": "閃避為主、「鬼魂之舞」、閃避／能量護盾混合、致盲、跑得快",
+   "play": "讓怪物中毒後連鎖爆炸，有裝備後一鍵清圖；打王用「毒素植栽」與「毒氣箭矢」。",
+   "pros": [
+    "清圖效率高",
+    "移動速度快",
+    "昇華帶來大幅強化"
+   ],
+   "cons": [
+    "魔力不夠用（需要擊殺回魔）",
+    "很吃弓",
+    "前期單體偏弱"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "pathfinder_concoction",
+   "cls": "Ranger",
+   "asc": "Pathfinder",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "S"
+   },
+   "en": "Concoction Pathfinder",
+   "name": "藥劑投擲 追獵者（方向）",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
+   "patch": "1.0 開服前推測",
+   "main": [
+    {
+     "en": "Shattering Concoction",
+     "zh": "粉碎混合物"
+    },
+    {
+     "en": "Explosive Concoction",
+     "zh": "爆裂物"
+    }
+   ],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "",
+   "defence": "",
+   "play": "1.0 對藥劑投擲的最大強化：「粉碎混合物」傷害 90–281%（原 70–185%），「爆裂物」100–408% 且範圍更大。",
+   "pros": [
+    "改版數值強化幅度最大"
+   ],
+   "cons": [
+    "尚未經過大規模實測"
+   ],
+   "budget": "",
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+  },
+  {
+   "id": "spirit_walker_minion_army",
+   "cls": "Huntress",
+   "asc": "Spirit Walker",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "S"
+   },
+   "en": "Minion Army Spirit Walker",
+   "name": "召喚軍團 魂靈行者",
+   "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Tame Beast",
+     "zh": "馴獸"
+    },
+    {
+     "en": "Wolf Pack",
+     "zh": "召喚惡狼"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rage III",
+     "zh": "盛怒 III"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Dialla's Desire",
+     "zh": "達拉的渴望"
+    },
+    {
+     "en": "Uul-Netol's Embrace",
+     "zh": "烏爾尼多的擁抱"
+    },
+    {
+     "en": "Efficiency II",
+     "zh": "效率 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Pain Offering",
+     "zh": "劇痛獻祭"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Ghost Dance",
+     "zh": "鬼魂之舞"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    },
+    {
+     "en": "Freezing Mark",
+     "zh": "冰凍印記"
+    },
+    {
+     "en": "Sniper's Mark",
+     "zh": "狙擊者印記"
+    },
+    {
+     "en": "Ravenous Swarm",
+     "zh": "貪婪蟲群"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Mighty Silverfist",
+     "zh": "神威銀拳"
+    },
+    {
+     "en": "Tyranny's Grip",
+     "zh": "暴政之握"
+    },
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Soul Mantle",
+     "zh": "祖靈之約"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Chaos Inoculation",
+     "zh": "異靈之體"
+    },
+    {
+     "en": "Trusted Kinship",
+     "zh": "可信之情"
+    },
+    {
+     "en": "Captivating Companionship",
+     "zh": "迷人陪伴"
+    },
+    {
+     "en": "Bond of the Wolf",
+     "zh": "狼之羈絆"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Wild Protector",
+     "zh": "荒野守護"
+    },
+    {
+     "en": "The Natural Order",
+     "zh": "自然秩序"
+    }
+   ],
+   "weapon": "劇情用十字弓，之後換權杖",
+   "defence": "能量護盾＋閃避、「鬼魂之舞」、「恢復期」，後期走「異靈之體」",
+   "play": "盟友與召喚物負責清怪，自己只要上詛咒與增益。第 3 章要馴服首領「神威銀拳」當盟友。",
+   "pros": [
+    "傷害非常高",
+    "走異靈之體後很耐打",
+    "後期按鍵很少",
+    "第 2 章就能轉召喚"
+   ],
+   "cons": [
+    "第 1–2 章不是召喚流",
+    "必須馴服特定盟友",
+    "需要特定傳奇"
+   ],
+   "budget": "洗點約 5,000–7,000 金幣",
+   "warn": ""
+  },
+  {
+   "id": "amazon_lightning_spear",
+   "cls": "Huntress",
+   "asc": "Amazon",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Lightning Spear Amazon",
+   "name": "閃電長矛 亞馬遜",
+   "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Lightning Spear",
+     "zh": "閃電長矛"
+    },
+    {
+     "en": "Storm Lance",
+     "zh": "風暴之槍"
+    },
+    {
+     "en": "Explosive Spear",
+     "zh": "爆炸長矛"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Lightning Attunement",
+     "zh": "閃電同調"
+    },
+    {
+     "en": "Fork",
+     "zh": "分裂"
+    },
+    {
+     "en": "Overabundance I",
+     "zh": "過剩 I"
+    },
+    {
+     "en": "Short Fuse I",
+     "zh": "易怒 I"
+    },
+    {
+     "en": "Elemental Armament I",
+     "zh": "元素武裝 I"
+    },
+    {
+     "en": "Deliberation",
+     "zh": "審慎"
+    },
+    {
+     "en": "Precision II",
+     "zh": "精準 II"
+    },
+    {
+     "en": "Clarity I",
+     "zh": "清晰 I"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Sniper's Mark",
+     "zh": "狙擊者印記"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Herald of Thunder",
+     "zh": "閃電之捷"
+    },
+    {
+     "en": "Wind Dancer",
+     "zh": "風魔舞者"
+    },
+    {
+     "en": "Ghost Dance",
+     "zh": "鬼魂之舞"
+    },
+    {
+     "en": "Parry",
+     "zh": "招架"
+    },
+    {
+     "en": "Disengage",
+     "zh": "脫離戰鬥"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Tangletongue",
+     "zh": "縛舌"
+    },
+    {
+     "en": "Levinstone",
+     "zh": "浮游石"
+    },
+    {
+     "en": "Lycosidae",
+     "zh": "狼蛛"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Predatory Instinct",
+     "zh": "獵食直覺"
+    },
+    {
+     "en": "In for the Kill",
+     "zh": "專注擊殺"
+    },
+    {
+     "en": "Critical Strike",
+     "zh": "暴擊"
+    },
+    {
+     "en": "Penetrate",
+     "zh": "穿透"
+    }
+   ],
+   "weapon": "長矛（後期阿可亞長矛），第 3 章前搭配輕盾",
+   "defence": "全身閃避裝、「鬼魂之舞」、「風魔舞者」，後期生命／能量護盾／閃避混合",
+   "play": "「閃電長矛」清圖，打王時輪流用「風暴之槍」與「爆炸長矛」。",
+   "pros": [
+    "清圖快",
+    "手感順暢",
+    "傷害穩定",
+    "昇華帶來大幅強化"
+   ],
+   "cons": [
+    "第 1 章比較辛苦",
+    "吃裝備",
+    "前期較脆"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "ritualist_thorns",
+   "cls": "Huntress",
+   "asc": "Ritualist",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Thorns Ritualist",
+   "name": "荊棘 儀式行者",
+   "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Spearfield",
+     "zh": "長矛之錐"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Thornskin II",
+     "zh": "荊棘之皮 II"
+    },
+    {
+     "en": "Charge Regulation",
+     "zh": "充能調節"
+    },
+    {
+     "en": "Resonance",
+     "zh": "共鳴"
+    },
+    {
+     "en": "Impurity",
+     "zh": "不淨"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Thunder",
+     "zh": "閃電之捷"
+    },
+    {
+     "en": "Blasphemy",
+     "zh": "瀆神"
+    },
+    {
+     "en": "Wolf Pack",
+     "zh": "召喚惡狼"
+    },
+    {
+     "en": "Volcanic Fissure",
+     "zh": "炎火脈動"
+    },
+    {
+     "en": "Sniper's Mark",
+     "zh": "狙擊者印記"
+    },
+    {
+     "en": "Ancestral Cry",
+     "zh": "先祖戰吼"
+    },
+    {
+     "en": "Earthshatter",
+     "zh": "碎地重擊"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Prized Pain",
+     "zh": "珍貴苦痛"
+    },
+    {
+     "en": "The Brass Dome",
+     "zh": "堅銅戰罩"
+    },
+    {
+     "en": "Palm of the Dreamer",
+     "zh": "幻夢者之掌"
+    },
+    {
+     "en": "Tangletongue",
+     "zh": "縛舌"
+    },
+    {
+     "en": "Mighty Silverfist",
+     "zh": "神威銀拳"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Vengeance",
+     "zh": "復仇"
+    },
+    {
+     "en": "Revenge",
+     "zh": "復仇"
+    },
+    {
+     "en": "Thornhide",
+     "zh": "荊棘之皮"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Unfurled Finger",
+     "zh": "展露之指"
+    },
+    {
+     "en": "Mystic Attunement",
+     "zh": "神秘同調"
+    },
+    {
+     "en": "Blood Boil",
+     "zh": "鮮血沸騰"
+    },
+    {
+     "en": "Wildwood Persistence",
+     "zh": "荒林堅毅"
+    }
+   ],
+   "weapon": "長矛（核心傳奇「珍貴苦痛」）",
+   "defence": "護甲為主、「荒林堅毅」回復、擊殺回血、抗性補滿",
+   "play": "近戰荊棘流，一鍵清怪，觸發頻率很高；「珍貴苦痛」讓近戰命中也觸發荊棘。",
+   "pros": [
+    "清怪與單體都強",
+    "回復能力強",
+    "一鍵操作",
+    "荊棘傷害容易堆到上限"
+   ],
+   "cons": [
+    "不能走異靈之體",
+    "洗點很貴（荊棘洗點約 13 萬金幣）",
+    "後綴詞綴需求高",
+    "依賴核心傳奇"
+   ],
+   "budget": "中（需核心傳奇）",
+   "warn": ""
+  },
+  {
+   "id": "lich_minion_army",
+   "cls": "Witch",
+   "asc": "Lich",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Minion Army Lich",
+   "name": "召喚軍團 巫妖",
+   "url": "https://maxroll.gg/poe2/build-guides/minion-army-lich-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Raging Spirits",
+     "zh": "憤怒狂靈"
+    },
+    {
+     "en": "Volcano",
+     "zh": "火山"
+    },
+    {
+     "en": "Unearth",
+     "zh": "屍術矢"
+    },
+    {
+     "en": "Skeletal Arsonist",
+     "zh": "骷髏縱火者"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Fire Attunement",
+     "zh": "火焰同調"
+    },
+    {
+     "en": "Overabundance I",
+     "zh": "過剩 I"
+    },
+    {
+     "en": "Arcane Surge",
+     "zh": "秘能波動"
+    },
+    {
+     "en": "Dialla's Desire",
+     "zh": "達拉的渴望"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Pain Offering",
+     "zh": "劇痛獻祭"
+    },
+    {
+     "en": "Elemental Weakness",
+     "zh": "元素要害"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Contagion",
+     "zh": "瘟疫"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    },
+    {
+     "en": "Wolf Pack",
+     "zh": "召喚惡狼"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Bones of Ullr",
+     "zh": "烏勒爾之骨"
+    },
+    {
+     "en": "Prism Guardian",
+     "zh": "元素的庇護"
+    },
+    {
+     "en": "Ventor's Gamble",
+     "zh": "賭神芬多"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Heavy Buffer",
+     "zh": "重裝緩衝"
+    },
+    {
+     "en": "Eternal Life",
+     "zh": "永生"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Soulless Form",
+     "zh": "無魂型態"
+    },
+    {
+     "en": "Necromantic Conduit",
+     "zh": "靈能導體"
+    },
+    {
+     "en": "Eternal Life",
+     "zh": "永生"
+    },
+    {
+     "en": "Crystalline Phylactery",
+     "zh": "晶化護符"
+    }
+   ],
+   "weapon": "權杖，中後期副手「元素的庇護」",
+   "defence": "堆能量護盾與回復、格擋、「永生」、「召喚惡狼」；抗性 75%，混沌約 60%",
+   "play": "以屍體召喚為主的施法者，用詛咒與「劇痛獻祭」強化召喚物。",
+   "pros": [
+    "傷害高",
+    "後期清圖強"
+   ],
+   "cons": [
+    "前期按鍵多",
+    "畫面很亂"
+   ],
+   "budget": "不需要傳奇",
+   "warn": ""
+  },
+  {
+   "id": "lich_essence_drain",
+   "cls": "Witch",
+   "asc": "Lich",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A",
+    "ARPG Meta": "S"
+   },
+   "en": "Essence Drain & Contagion Lich",
+   "name": "靈魂吸取＋瘟疫 巫妖",
+   "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide",
+   "patch": "0.5.5",
+   "main": [
+    {
+     "en": "Essence Drain",
+     "zh": "靈魂吸取"
+    },
+    {
+     "en": "Contagion",
+     "zh": "瘟疫"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Decaying Hex",
+     "zh": "腐朽咒術"
+    },
+    {
+     "en": "Escalating Poison",
+     "zh": "遞增之毒"
+    },
+    {
+     "en": "Zenith II",
+     "zh": "極盛 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Chaos Bolt",
+     "zh": "混沌弩箭"
+    },
+    {
+     "en": "Sigil of Power",
+     "zh": "咒符之力"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Dark Effigy",
+     "zh": "黑暗雕像"
+    },
+    {
+     "en": "Withering Presence",
+     "zh": "凋零光環"
+    },
+    {
+     "en": "Blasphemy",
+     "zh": "瀆神"
+    },
+    {
+     "en": "Temporal Chains",
+     "zh": "時空鎖鏈"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    },
+    {
+     "en": "Ravenous Swarm",
+     "zh": "貪婪蟲群"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Atziri's Disdain",
+     "zh": "阿茲里的蔑視"
+    },
+    {
+     "en": "Visage of Ayah",
+     "zh": "艾雅面紗"
+    },
+    {
+     "en": "Doedre's Tenure",
+     "zh": "德瑞的精神手套"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Eldritch Empowerment",
+     "zh": "異能賦予"
+    },
+    {
+     "en": "Soulless Form",
+     "zh": "無魂型態"
+    },
+    {
+     "en": "Eternal Life",
+     "zh": "永生"
+    },
+    {
+     "en": "Crystalline Phylactery",
+     "zh": "晶化護符"
+    }
+   ],
+   "weapon": "法杖＋法器，第二組放長杖（「咒符之力」）",
+   "defence": "大量能量護盾、「永生」、「恢復期」、「時空鎖鏈」緩速",
+   "play": "「瘟疫」＋「靈魂吸取」兩鍵擴散清圖，「黑暗雕像」搭配持續傷害打王。",
+   "pros": [
+    "清圖非常好",
+    "能量護盾量大",
+    "不需要傳奇",
+    "1.0 新增「衰敗」對此流派有利（ARPG Meta）"
+   ],
+   "cons": [
+    "「別被打到」的玩法",
+    "清圖速度中等"
+   ],
+   "budget": "",
+   "warn": "Maxroll 這篇攻略仍是 0.5.5 版內容，1.0 尚未更新；1.0 的評價來自 ARPG Meta 的改版分析。"
+  },
+  {
+   "id": "lich_lightning_minion",
+   "cls": "Witch",
+   "asc": "Lich",
+   "tags": [
+    "start"
+   ],
+   "tier": {
+    "Maxroll": "C"
+   },
+   "en": "Lightning Minion Lich",
+   "name": "閃電召喚 巫妖",
+   "url": "https://maxroll.gg/poe2/build-guides/storm-mage-lich-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Skeletal Storm Mage",
+     "zh": "骷髏風暴法師"
+    }
+   ],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "權杖",
+   "defence": "",
+   "play": "以骷髏風暴法師為主的閃電召喚流。",
+   "pros": [],
+   "cons": [],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "infernalist_minion_army",
+   "cls": "Witch",
+   "asc": "Infernalist",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Minion Army Infernalist",
+   "name": "召喚軍團 獄火師",
+   "url": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Raging Spirits",
+     "zh": "憤怒狂靈"
+    },
+    {
+     "en": "Volcano",
+     "zh": "火山"
+    },
+    {
+     "en": "Unearth",
+     "zh": "屍術矢"
+    },
+    {
+     "en": "Skeletal Arsonist",
+     "zh": "骷髏縱火者"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Infernal Legion I",
+     "zh": "煉獄軍團 I"
+    },
+    {
+     "en": "Unleash",
+     "zh": "釋放"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Magnified Area II",
+     "zh": "增幅光環 II"
+    },
+    {
+     "en": "Overabundance I",
+     "zh": "過剩 I"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Pain Offering",
+     "zh": "劇痛獻祭"
+    },
+    {
+     "en": "Elemental Weakness",
+     "zh": "元素要害"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Bonestorm",
+     "zh": "骸骨風暴"
+    },
+    {
+     "en": "Entangle",
+     "zh": "纏繞"
+    },
+    {
+     "en": "Thunderstorm",
+     "zh": "閃電風暴"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Bones of Ullr",
+     "zh": "烏勒爾之骨"
+    },
+    {
+     "en": "Prism Guardian",
+     "zh": "元素的庇護"
+    },
+    {
+     "en": "Ventor's Gamble",
+     "zh": "賭神芬多"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Mind Over Matter",
+     "zh": "心靈昇華"
+    },
+    {
+     "en": "Heavy Buffer",
+     "zh": "重裝緩衝"
+    },
+    {
+     "en": "Efficient Casting",
+     "zh": "高效施法"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Loyal Hellhound",
+     "zh": "忠誠獄犬"
+    },
+    {
+     "en": "Altered Flesh",
+     "zh": "變形肉體"
+    },
+    {
+     "en": "Beidat's Will",
+     "zh": "貝達特之志"
+    }
+   ],
+   "weapon": "權杖＋「元素的庇護」",
+   "defence": "堆能量護盾、格擋、「心靈昇華」；抗性 75%，混沌約 60%",
+   "play": "與召喚巫妖同樣的軍團打法，前期裝備便宜。",
+   "pros": [
+    "傷害高",
+    "前期裝備便宜"
+   ],
+   "cons": [
+    "畫面很亂",
+    "不建議專家模式",
+    "前期按鍵多"
+   ],
+   "budget": "低",
+   "warn": ""
+  },
+  {
+   "id": "blood_mage_bleed_bow",
+   "cls": "Witch",
+   "asc": "Blood Mage",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "A"
+   },
+   "en": "Bleed Bow Blood Mage",
+   "name": "流血弓 血法師（方向）",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
+   "patch": "1.0 開服前推測",
+   "main": [],
+   "supports": [],
+   "skills": [
+    {
+     "en": "Essence Drain",
+     "zh": "靈魂吸取"
+    },
+    {
+     "en": "Contagion",
+     "zh": "瘟疫"
+    }
+   ],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "弓",
+   "defence": "",
+   "play": "轉型用的路線：先用「靈魂吸取」＋「瘟疫」升級，再轉成流血弓。",
+   "pros": [],
+   "cons": [
+    "沒有完整攻略",
+    "沒有天梯資料驗證"
+   ],
+   "budget": "",
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+  },
+  {
+   "id": "dov_minion",
+   "cls": "Sorceress",
+   "asc": "Disciple of Varashta",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A",
+    "ARPG Meta": "A"
+   },
+   "en": "Disciple of Varashta Minion",
+   "name": "巨靈召喚 瓦拉什塔門徒",
+   "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Kelari's Deception",
+     "zh": "克拉里的欺瞞"
+    },
+    {
+     "en": "Kelari's Brutality",
+     "zh": "克拉里的殘酷"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Overabundance I",
+     "zh": "過剩 I"
+    },
+    {
+     "en": "Unleash",
+     "zh": "釋放"
+    },
+    {
+     "en": "Pierce III",
+     "zh": "穿透 III"
+    },
+    {
+     "en": "Lightning Attunement",
+     "zh": "閃電同調"
+    },
+    {
+     "en": "Kurgal's Leash",
+     "zh": "柯戈的繩索"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Elemental Weakness",
+     "zh": "元素要害"
+    },
+    {
+     "en": "Pain Offering",
+     "zh": "劇痛獻祭"
+    },
+    {
+     "en": "Raging Spirits",
+     "zh": "憤怒狂靈"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    },
+    {
+     "en": "Wolf Pack",
+     "zh": "召喚惡狼"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Bones of Ullr",
+     "zh": "烏勒爾之骨"
+    },
+    {
+     "en": "Soul Mantle",
+     "zh": "祖靈之約"
+    },
+    {
+     "en": "Waveshaper",
+     "zh": "浪湧塑形器"
+    },
+    {
+     "en": "Prism Guardian",
+     "zh": "元素的庇護"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Chaos Inoculation",
+     "zh": "異靈之體"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Barya of Kelari",
+     "zh": "克拉里的巨靈之幣"
+    },
+    {
+     "en": "Barya of Ruzhan",
+     "zh": "魯兹安的巨靈之幣"
+    },
+    {
+     "en": "The Fourth Teaching",
+     "zh": "第四教誨"
+    },
+    {
+     "en": "Sacred Rituals",
+     "zh": "神聖儀式"
+    }
+   ],
+   "weapon": "權杖",
+   "defence": "純能量護盾裝（走異靈之體前約 5–6 千護盾）、「異靈之體」、「恢復期」、「召喚惡狼」",
+   "play": "輪流施放巨靈的指令技能（有冷卻），再用詛咒與增益強化召喚物。ARPG Meta 也把瓦拉什塔列為 SSF／專家模式的安全選擇。",
+   "pros": [
+    "非常耐打",
+    "傷害非常高",
+    "成長靠角色等級而不是裝備"
+   ],
+   "cons": [
+    "按鍵很多",
+    "畫面很亂"
+   ],
+   "budget": "不需要傳奇",
+   "warn": ""
+  },
+  {
+   "id": "dov_plant",
+   "cls": "Sorceress",
+   "asc": "Disciple of Varashta",
+   "tags": [
+    "end",
+    "level"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Disciple of Varashta Plant",
+   "name": "植物纏繞 瓦拉什塔門徒",
+   "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-plant-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Entangle",
+     "zh": "纏繞"
+    },
+    {
+     "en": "Thunderstorm",
+     "zh": "閃電風暴"
+    },
+    {
+     "en": "Thrashing Vines",
+     "zh": "藤蔓痛打"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Accelerated Growth II",
+     "zh": "飛速生長II"
+    },
+    {
+     "en": "Living Lightning",
+     "zh": "活體閃電"
+    },
+    {
+     "en": "Considered Casting",
+     "zh": "細思施法"
+    },
+    {
+     "en": "Efficiency II",
+     "zh": "效率 II"
+    },
+    {
+     "en": "Prolonged Duration II",
+     "zh": "延長持續時間 II"
+    },
+    {
+     "en": "Kurgal's Leash",
+     "zh": "柯戈的繩索"
+    },
+    {
+     "en": "Uruk's Smelting",
+     "zh": "厄羅克的鍛鍊"
+    },
+    {
+     "en": "Uul-Netol's Embrace",
+     "zh": "烏爾尼多的擁抱"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Contagion",
+     "zh": "瘟疫"
+    },
+    {
+     "en": "Essence Drain",
+     "zh": "靈魂吸取"
+    },
+    {
+     "en": "Sigil of Power",
+     "zh": "咒符之力"
+    },
+    {
+     "en": "Blasphemy",
+     "zh": "瀆神"
+    },
+    {
+     "en": "Temporal Chains",
+     "zh": "時空鎖鏈"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Bushwhack",
+     "zh": "突襲"
+    },
+    {
+     "en": "Idol of Uldurn",
+     "zh": "奧敦塑像"
+    },
+    {
+     "en": "Ingenuity",
+     "zh": "獨創"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Wildsurge Incantation",
+     "zh": "荒野湧浪咒"
+    },
+    {
+     "en": "Chaos Inoculation",
+     "zh": "異靈之體"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Barya of Ruzhan",
+     "zh": "魯兹安的巨靈之幣"
+    },
+    {
+     "en": "Barya of Kelari",
+     "zh": "克拉里的巨靈之幣"
+    },
+    {
+     "en": "Instruments of Power",
+     "zh": "力量之器"
+    },
+    {
+     "en": "The Fourth Teaching",
+     "zh": "第四教誨"
+    },
+    {
+     "en": "Sacred Rituals",
+     "zh": "神聖儀式"
+    }
+   ],
+   "weapon": "長杖＋法器，第二組放「咒符之力」長杖",
+   "defence": "前期護甲，之後能量護盾＋「異靈之體」",
+   "play": "狂按「纏繞」，上面疊「閃電風暴」，打王時維持「藤蔓痛打」。",
+   "pros": [
+    "清圖好",
+    "非常耐打"
+   ],
+   "cons": [
+    "前期升級較弱",
+    "畫面很亂",
+    "兩鍵操作"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "stormweaver_arc",
+   "cls": "Sorceress",
+   "asc": "Stormweaver",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Arc Stormweaver",
+   "name": "電弧 風暴編織者",
+   "url": "https://maxroll.gg/poe2/build-guides/arc-stormweaver-build-guide",
+   "patch": "0.5（已封存）",
+   "main": [
+    {
+     "en": "Arc",
+     "zh": "電弧"
+    },
+    {
+     "en": "Orb of Storms",
+     "zh": "風暴漩渦"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Long Fuse II",
+     "zh": "長引線 II"
+    },
+    {
+     "en": "Prolonged Duration II",
+     "zh": "延長持續時間 II"
+    },
+    {
+     "en": "Uhtred's Augury",
+     "zh": "烏特雷的占卜術"
+    },
+    {
+     "en": "Zenith II",
+     "zh": "極盛 II"
+    },
+    {
+     "en": "Dialla's Desire",
+     "zh": "達拉的渴望"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Mana Tempest",
+     "zh": "魔力暴風"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Elemental Weakness",
+     "zh": "元素要害"
+    },
+    {
+     "en": "Sigil of Power",
+     "zh": "咒符之力"
+    },
+    {
+     "en": "Living Bomb",
+     "zh": "活體炸彈"
+    },
+    {
+     "en": "Archmage",
+     "zh": "大法師"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Sione's Temper",
+     "zh": "西奧妮的鍛鍊"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Chaos Inoculation",
+     "zh": "異靈之體"
+    },
+    {
+     "en": "Eldritch Battery",
+     "zh": "異能魔力"
+    }
+   ],
+   "ascOrder": [],
+   "weapon": "前期長杖，中後期法杖＋法器，第二組放長杖",
+   "defence": "大量能量護盾（6000 以上再走異靈之體）、抗性補滿",
+   "play": "先放「風暴漩渦」再用「電弧」清圖，打王加上印記、詛咒、「活體炸彈」與「魔力暴風」。",
+   "pros": [
+    "範圍清圖強",
+    "能量護盾量大"
+   ],
+   "cons": [
+    "魔力難以維持",
+    "連招複雜",
+    "「大法師」需要約 60 點額外精魂"
+   ],
+   "budget": "",
+   "warn": "Maxroll 已把這篇攻略封存，內文仍是 0.5 版，1.0 數值可能不同。"
+  },
+  {
+   "id": "witchhunter_permafrost",
+   "cls": "Mercenary",
+   "asc": "Witchhunter",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "S"
+   },
+   "en": "Permafrost Bolt Witchhunter",
+   "name": "永凍弩箭 女巫獵人",
+   "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Permafrost Bolts",
+     "zh": "永凍弩箭"
+    },
+    {
+     "en": "Fragmentation Rounds",
+     "zh": "分裂彈藥"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Close Combat II",
+     "zh": "近身戰 II"
+    },
+    {
+     "en": "Arjun's Medal",
+     "zh": "亞瓊的獎章"
+    },
+    {
+     "en": "Shard Scavenger",
+     "zh": "碎片清除者"
+    },
+    {
+     "en": "Charged Mark",
+     "zh": "蓄電印記"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Explosive Grenade",
+     "zh": "爆炸擲彈"
+    },
+    {
+     "en": "Freezing Mark",
+     "zh": "冰凍印記"
+    },
+    {
+     "en": "Herald of Ash",
+     "zh": "灰燼之捷"
+    },
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Wind Dancer",
+     "zh": "風魔舞者"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Hyrri's Ire",
+     "zh": "西里的戰衣"
+    },
+    {
+     "en": "Sine Aequo",
+     "zh": "無與倫比"
+    },
+    {
+     "en": "Yoke of Suffering",
+     "zh": "磨難之軛"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Pitiless Killer",
+     "zh": "冷酷殺手"
+    },
+    {
+     "en": "Judge, Jury, and Executioner",
+     "zh": "法官、陪審團和劊子手"
+    },
+    {
+     "en": "Obsessive Rituals",
+     "zh": "執著祭儀"
+    },
+    {
+     "en": "Ceremonial Ablution",
+     "zh": "儀式淨身"
+    }
+   ],
+   "weapon": "十字弓（兩組武器都鎖定，切換時不用裝填）",
+   "defence": "閃避＋偏斜，「執著祭儀」與「儀式淨身」的巫術護盾（約 5,000 傷害護盾）",
+   "play": "「永凍弩箭」冰凍怪群，再用「分裂彈藥」打碎被冰凍的敵人。",
+   "pros": [
+    "劇情非常輕鬆",
+    "1 到 100 等都用同一套技能",
+    "護盾防禦很強"
+   ],
+   "cons": [
+    "十字弓手感見仁見智",
+    "站位不好會被圍"
+   ],
+   "budget": "不需要傳奇",
+   "warn": "攻略作者註明 1.0 新天賦樹仍在調整。ARPG Meta 指出 1.0 巫術護盾有硬上限，堆疊型玩法被削弱。"
+  },
+  {
+   "id": "tactician_stormblast",
+   "cls": "Mercenary",
+   "asc": "Tactician",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "B",
+    "ARPG Meta": "A"
+   },
+   "en": "Stormblast Bolts Tactician",
+   "name": "雷暴彈藥 智勇軍師",
+   "url": "https://maxroll.gg/poe2/build-guides/stormblast-bolts-tactician",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Stormblast Bolts",
+     "zh": "雷暴彈藥"
+    },
+    {
+     "en": "Shockburst Shards",
+     "zh": "震爆碎片"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Fork",
+     "zh": "分裂"
+    },
+    {
+     "en": "Armour Demolisher I",
+     "zh": "護甲破壞者 I"
+    },
+    {
+     "en": "Berserk",
+     "zh": "狂戰"
+    },
+    {
+     "en": "Vitality II",
+     "zh": "活力 II"
+    },
+    {
+     "en": "Precision II",
+     "zh": "精準 II"
+    },
+    {
+     "en": "Magnified Area I",
+     "zh": "增幅光環 I"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Explosive Shot",
+     "zh": "爆炸箭矢"
+    },
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Herald of Thunder",
+     "zh": "閃電之捷"
+    },
+    {
+     "en": "Trinity",
+     "zh": "三相"
+    },
+    {
+     "en": "Infernal Cry",
+     "zh": "煉獄戰吼"
+    },
+    {
+     "en": "Freezing Mark",
+     "zh": "冰凍印記"
+    },
+    {
+     "en": "Permafrost Bolts",
+     "zh": "永凍弩箭"
+    },
+    {
+     "en": "Fragmentation Rounds",
+     "zh": "分裂彈藥"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Painter's Servant",
+     "zh": "畫家的侍從"
+    },
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Constricting Command",
+     "zh": "限制之令"
+    },
+    {
+     "en": "Surefooted Sigil",
+     "zh": "穩健印記"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Polish That Gear",
+     "zh": "為齒輪拋光"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Unleash Hell!",
+     "zh": "火力全開！"
+    },
+    {
+     "en": "A Solid Plan",
+     "zh": "可靠的計畫"
+    },
+    {
+     "en": "Suppressing Fire",
+     "zh": "火力抑制"
+    },
+    {
+     "en": "Right Where We Want Them",
+     "zh": "位置正好"
+    }
+   ],
+   "weapon": "十字弓（同一把複製到兩組武器，切換時不用裝填）",
+   "defence": "控場（釘住敵人）、包圍類天賦、「為齒輪拋光」的偏斜；狂暴會扣血，建議補「活力 II」",
+   "play": "先疊好「雷暴彈藥」，翻滾引爆並叫出幻影弓手，全部敵人都被釘住。",
+   "pros": [
+    "單體傷害非常高",
+    "機動性高",
+    "控場強",
+    "幾乎不用連招"
+   ],
+   "cons": [
+    "依賴控場",
+    "狂暴會持續扣血",
+    "三位一體需要平均的元素轉換詞綴"
+   ],
+   "budget": "「限制之令」（4 更少）是門檻，不需要買 5 的",
+   "warn": "1.0 開服時電能彈藥傷害從 190% 降到 109%，十字弓魔力消耗也有調整。"
+  },
+  {
+   "id": "merc_grenade",
+   "cls": "Mercenary",
+   "asc": "Tactician",
+   "tags": [
+    "level",
+    "start"
+   ],
+   "tier": {},
+   "en": "Grenade Mercenary (Leveling)",
+   "name": "爆彈 傭兵（升級路線）",
+   "url": "https://maxroll.gg/poe2/build-guides/grenade-mercenary-leveling-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Explosive Grenade",
+     "zh": "爆炸擲彈"
+    },
+    {
+     "en": "Flash Grenade",
+     "zh": "閃光擲彈"
+    },
+    {
+     "en": "Gas Grenade",
+     "zh": "毒氣擲彈"
+    },
+    {
+     "en": "Cluster Grenade",
+     "zh": "集束擲彈"
+    },
+    {
+     "en": "Mortar Cannon",
+     "zh": "迫擊砲"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Short Fuse I",
+     "zh": "易怒 I"
+    },
+    {
+     "en": "Deliberation",
+     "zh": "審慎"
+    },
+    {
+     "en": "Concentrated Area",
+     "zh": "集中範圍"
+    },
+    {
+     "en": "Magnified Area I",
+     "zh": "增幅光環 I"
+    },
+    {
+     "en": "Life Leech III",
+     "zh": "生命偷取 III"
+    },
+    {
+     "en": "Multishot I",
+     "zh": "多重射擊 I"
+    },
+    {
+     "en": "Clarity II",
+     "zh": "清晰 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Thunder",
+     "zh": "閃電之捷"
+    },
+    {
+     "en": "Herald of Ash",
+     "zh": "灰燼之捷"
+    },
+    {
+     "en": "Pounce",
+     "zh": "猛撲"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "The Three Dragons",
+     "zh": "三龍戰紀"
+    },
+    {
+     "en": "Leather Bound Gauntlets",
+     "zh": "皮革綁縛護手"
+    },
+    {
+     "en": "Insulated Treads",
+     "zh": "絕緣步伐"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Polymathy",
+     "zh": "博學的"
+    },
+    {
+     "en": "Iron Reflexes",
+     "zh": "霸體"
+    }
+   ],
+   "ascOrder": [],
+   "weapon": "十字弓（高物理與火焰傷害）",
+   "defence": "護甲（「霸體」把閃避轉成護甲）、護甲套用至元素傷害、生命、閃光爆彈吸血",
+   "play": "先用閃光爆彈暈眩，再丟爆彈，躲在爆炸牆後面打。智勇軍師、女巫獵人、古靈軍團三種昇華都能用。",
+   "pros": [
+    "新手友善",
+    "範圍與打王傷害都強",
+    "自己打的裝備就夠用"
+   ],
+   "cons": [
+    "長時間打王會缺魔",
+    "爆炸特效很刺眼、會掉幀",
+    "1.0 每發爆彈都會消耗一次冷卻"
+   ],
+   "budget": "低",
+   "warn": ""
+  },
+  {
+   "id": "gemling_perfect_strike",
+   "cls": "Mercenary",
+   "asc": "Gemling Legionnaire",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "B"
+   },
+   "en": "Perfect Strike Gemling",
+   "name": "完美打擊 古靈軍團（方向）",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
+   "patch": "1.0 開服前推測",
+   "main": [
+    {
+     "en": "Perfect Strike",
+     "zh": "完美打擊"
+    }
+   ],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "",
+   "defence": "",
+   "play": "打菁英與王很強，但清圖慢。",
+   "pros": [
+    "打王強"
+   ],
+   "cons": [
+    "清圖慢",
+    "沒有完整攻略"
+   ],
+   "budget": "",
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+  },
+  {
+   "id": "ma_whirling_assault",
+   "cls": "Monk",
+   "asc": "Martial Artist",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A",
+    "ARPG Meta": "S"
+   },
+   "en": "Whirling Assault Martial Artist",
+   "name": "迴旋擊 武聖",
+   "url": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Whirling Assault",
+     "zh": "迴旋擊"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Armour Break III",
+     "zh": "護甲破壞 III"
+    },
+    {
+     "en": "Armour Explosion",
+     "zh": "護甲爆破"
+    },
+    {
+     "en": "Atalui's Bloodletting",
+     "zh": "阿特路伊的出血"
+    },
+    {
+     "en": "Garukhan's Resolve",
+     "zh": "卡洛翰的決心"
+    },
+    {
+     "en": "Rakiata's Flow",
+     "zh": "萊基亞塔的流動"
+    },
+    {
+     "en": "Blind II",
+     "zh": "致盲II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Ash",
+     "zh": "灰燼之捷"
+    },
+    {
+     "en": "Charged Staff",
+     "zh": "充能長杖"
+    },
+    {
+     "en": "Tempest Bell",
+     "zh": "風暴之鐘"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Freezing Mark",
+     "zh": "冰凍印記"
+    },
+    {
+     "en": "Elemental Weakness",
+     "zh": "元素要害"
+    },
+    {
+     "en": "Storm Wave",
+     "zh": "風暴浪湧"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Ailith's Chimes",
+     "zh": "艾莉絲的管鐘"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Hollow Focus Technique",
+     "zh": "空無專注之技"
+    },
+    {
+     "en": "Way of the Stonefist",
+     "zh": "石拳之道"
+    },
+    {
+     "en": "Runic Meridians",
+     "zh": "符文子午線"
+    },
+    {
+     "en": "Way of the Mountain",
+     "zh": "山巒之道"
+    }
+   ],
+   "weapon": "細杖（目標 400 以上物理 DPS，後期 550+）",
+   "defence": "大量能量護盾、閃避、偏斜、「鬼魂之舞」，冰凍或暈眩讓敵人無法動作",
+   "play": "「迴旋擊」搭配「灰燼之捷」清全畫面，冰凍、控住敵人，走「別被打到」路線。",
+   "pros": [
+    "範圍清圖強",
+    "能量護盾量大",
+    "什麼內容都能打（ARPG Meta）"
+   ],
+   "cons": [
+    "需要 400+ 物理 DPS 的細杖才順",
+    "41 等前的劇情比較辛苦",
+    "切換魔符時「充能長杖」有已知錯誤"
+   ],
+   "budget": "細杖初期 5–10 崇高石，之後 10–50 崇高石或 1–2 神聖石",
+   "warn": ""
+  },
+  {
+   "id": "ma_falling_thunder",
+   "cls": "Monk",
+   "asc": "Martial Artist",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A",
+    "ARPG Meta": "A"
+   },
+   "en": "Falling Thunder Martial Artist",
+   "name": "崩雷鳴 武聖",
+   "url": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Falling Thunder",
+     "zh": "崩雷鳴"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Fist of War II",
+     "zh": "拳霸 II"
+    },
+    {
+     "en": "Culmination II",
+     "zh": "頂點 II"
+    },
+    {
+     "en": "Elemental Armament II",
+     "zh": "元素武裝 II"
+    },
+    {
+     "en": "Rage I",
+     "zh": "盛怒 I"
+    },
+    {
+     "en": "Blindside",
+     "zh": "偷襲"
+    },
+    {
+     "en": "Pinpoint Critical",
+     "zh": "精確暴擊"
+    },
+    {
+     "en": "Garukhan's Resolve",
+     "zh": "卡洛翰的決心"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Killing Palm",
+     "zh": "摧命之掌"
+    },
+    {
+     "en": "Wind Blast",
+     "zh": "破風爆裂"
+    },
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Herald of Thunder",
+     "zh": "閃電之捷"
+    },
+    {
+     "en": "Tempest Bell",
+     "zh": "風暴之鐘"
+    },
+    {
+     "en": "Charged Staff",
+     "zh": "充能長杖"
+    },
+    {
+     "en": "Whirling Assault",
+     "zh": "迴旋擊"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Ailith's Chimes",
+     "zh": "艾莉絲的管鐘"
+    },
+    {
+     "en": "Prism of Belief",
+     "zh": "信仰棱鏡"
+    },
+    {
+     "en": "Shavronne's Satchel",
+     "zh": "薛朗的背包"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Hollow Focus Technique",
+     "zh": "空無專注之技"
+    },
+    {
+     "en": "Way of the Stonefist",
+     "zh": "石拳之道"
+    },
+    {
+     "en": "Runic Meridians",
+     "zh": "符文子午線"
+    },
+    {
+     "en": "Martial Adept",
+     "zh": "武術精通"
+    },
+    {
+     "en": "Martial Master",
+     "zh": "武術宗師"
+    }
+   ],
+   "weapon": "細杖",
+   "defence": "能量護盾（後期走異靈之體）、閃避、偏斜、「武術精通」",
+   "play": "累積連擊轉成暴擊球，再用「崩雷鳴」一次放出大範圍傷害，冰霜之捷負責連鎖爆炸。",
+   "pros": [
+    "成長性很好",
+    "傳令連鎖爆炸",
+    "打王傷害高"
+   ],
+   "cons": [
+    "近戰",
+    "第 1 章辛苦",
+    "要累積連擊"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "ma_storm_wave",
+   "cls": "Monk",
+   "asc": "Martial Artist",
+   "tags": [
+    "end",
+    "level"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Hollow Focus Storm Wave Martial Artist",
+   "name": "風暴之波 武聖",
+   "url": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Shattering Palm",
+     "zh": "粉碎之掌"
+    },
+    {
+     "en": "Storm Wave",
+     "zh": "風暴浪湧"
+    },
+    {
+     "en": "Tempest Bell",
+     "zh": "風暴之鐘"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Magnified Area II",
+     "zh": "增幅光環 II"
+    },
+    {
+     "en": "Ancestral Call II",
+     "zh": "先祖怒嚎 II"
+    },
+    {
+     "en": "Rage III",
+     "zh": "盛怒 III"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Vorana's Siege",
+     "zh": "沃拉娜的圍攻"
+    },
+    {
+     "en": "Garukhan's Resolve",
+     "zh": "卡洛翰的決心"
+    },
+    {
+     "en": "Precision II",
+     "zh": "精準 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Charged Staff",
+     "zh": "充能長杖"
+    },
+    {
+     "en": "Whirling Slash",
+     "zh": "迴旋斬"
+    },
+    {
+     "en": "Twister",
+     "zh": "旋風"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Vestige of Darkness",
+     "zh": "幽暗殘餘"
+    },
+    {
+     "en": "Grip of Winter",
+     "zh": "凜冬之握"
+    },
+    {
+     "en": "Wake of Destruction",
+     "zh": "覆滅之兆"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Way of the Mountain",
+     "zh": "山巒之道"
+    },
+    {
+     "en": "Way of the Stonefist",
+     "zh": "石拳之道"
+    },
+    {
+     "en": "Hollow Focus Technique",
+     "zh": "空無專注之技"
+    },
+    {
+     "en": "Runic Meridians",
+     "zh": "符文子午線"
+    }
+   ],
+   "weapon": "前期長矛（「迴旋斬」／「旋風」升級），後期物理細杖",
+   "defence": "閃避＋能量護盾、偏斜堆到 95% 上限、「鬼魂之舞」",
+   "play": "用「粉碎之掌」衝進怪群，「冰霜之捷」連鎖爆炸，打王時疊「風暴浪湧」的裂縫。",
+   "pros": [
+    "升級非常快",
+    "傳令爆炸",
+    "閃避很耐打"
+   ],
+   "cons": [
+    "僧侶前期脆",
+    "風暴之波需要站位",
+    "切換武器時「充能長杖」有已知錯誤"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "acolyte_minion_army",
+   "cls": "Monk",
+   "asc": "Acolyte of Chayula",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Minion Army Acolyte of Chayula",
+   "name": "召喚軍團 夏烏拉侍僧",
+   "url": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Raging Spirits",
+     "zh": "憤怒狂靈"
+    },
+    {
+     "en": "Bind Spectre",
+     "zh": "束縛幽魂"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Arcane Surge",
+     "zh": "秘能波動"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Explosive Grenade",
+     "zh": "爆炸擲彈"
+    },
+    {
+     "en": "Pain Offering",
+     "zh": "劇痛獻祭"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    },
+    {
+     "en": "Wolf Pack",
+     "zh": "召喚惡狼"
+    },
+    {
+     "en": "War Banner",
+     "zh": "戰爭之旗"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Bones of Ullr",
+     "zh": "烏勒爾之骨"
+    },
+    {
+     "en": "Alpha's Howl",
+     "zh": "極地之嗥"
+    },
+    {
+     "en": "Prism Guardian",
+     "zh": "元素的庇護"
+    },
+    {
+     "en": "Amanamu's Gaze",
+     "zh": "阿姆那姆的邪眼"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Mind Over Matter",
+     "zh": "心靈昇華"
+    },
+    {
+     "en": "Heavy Buffer",
+     "zh": "重裝緩衝"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Waking Dream",
+     "zh": "夢醒"
+    },
+    {
+     "en": "Choice of Power",
+     "zh": "力量之選"
+    },
+    {
+     "en": "Chayula's Gift",
+     "zh": "夏烏拉之禮"
+    }
+   ],
+   "weapon": "升級用十字弓，召喚階段換權杖",
+   "defence": "能量護盾／閃避混合、「心靈昇華」、「重裝緩衝」、「召喚惡狼」",
+   "play": "第 5 章前用爆彈，之後轉成召喚：憤怒狂靈與骷髏，最後是瘟疫收割者幽魂。",
+   "pros": [
+    "傷害非常高",
+    "中期很耐打",
+    "中期按鍵少"
+   ],
+   "cons": [
+    "攻略不建議專家模式",
+    "第 1–3 章不是召喚流",
+    "中期前偏脆"
+   ],
+   "budget": "第 5 章洗點約 7 萬金幣",
+   "warn": ""
+  },
+  {
+   "id": "acolyte_poisonburst",
+   "cls": "Monk",
+   "asc": "Acolyte of Chayula",
+   "tags": [
+    "end",
+    "level"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Poisonburst Arrow Acolyte of Chayula",
+   "name": "毒爆箭矢 夏烏拉侍僧",
+   "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Poisonburst Arrow",
+     "zh": "毒爆箭矢"
+    },
+    {
+     "en": "Toxic Growth",
+     "zh": "毒素植栽"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Bursting Plague",
+     "zh": "爆裂瘟疫"
+    },
+    {
+     "en": "Fork",
+     "zh": "分裂"
+    },
+    {
+     "en": "Concentrated Area",
+     "zh": "集中範圍"
+    },
+    {
+     "en": "Deliberation",
+     "zh": "審慎"
+    },
+    {
+     "en": "Poison III",
+     "zh": "中毒 III"
+    },
+    {
+     "en": "Prolonged Duration II",
+     "zh": "延長持續時間 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Plague",
+     "zh": "瘟疫之捷"
+    },
+    {
+     "en": "Plague Bearer",
+     "zh": "病疫之難"
+    },
+    {
+     "en": "Gas Arrow",
+     "zh": "毒氣箭矢"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Ghost Dance",
+     "zh": "鬼魂之舞"
+    },
+    {
+     "en": "Blasphemy",
+     "zh": "瀆神"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Splinterheart",
+     "zh": "裂心"
+    },
+    {
+     "en": "Plaguefinger",
+     "zh": "瘟疫之指"
+    },
+    {
+     "en": "Absent Amulet",
+     "zh": "虛無護身符"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Waking Dream",
+     "zh": "夢醒"
+    },
+    {
+     "en": "Choice of Power",
+     "zh": "力量之選"
+    },
+    {
+     "en": "Chayula's Gift",
+     "zh": "夏烏拉之禮"
+    }
+   ],
+   "weapon": "弓（前期「裂心」，後期「瘟疫之指」）",
+   "defence": "閃避／能量護盾／偏斜混合，「夏烏拉之禮」輕鬆補滿混沌抗性",
+   "play": "「毒爆箭矢」加上「瘟疫之捷」連鎖爆炸，打王用「毒素植栽」。",
+   "pros": [
+    "清圖手感好",
+    "「力量之選」傷害會疊加"
+   ],
+   "cons": [
+    "第 1 章很弱",
+    "準備工作多",
+    "部分強度來自可能被修正的機制"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "acolyte_lightning_minion",
+   "cls": "Monk",
+   "asc": "Acolyte of Chayula",
+   "tags": [
+    "start"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Lightning Minion Acolyte of Chayula",
+   "name": "閃電召喚 夏烏拉侍僧",
+   "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Skeletal Storm Mage",
+     "zh": "骷髏風暴法師"
+    }
+   ],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "權杖",
+   "defence": "",
+   "play": "以骷髏風暴法師為主的閃電召喚流。",
+   "pros": [],
+   "cons": [],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "shaman_minion_army",
+   "cls": "Druid",
+   "asc": "Shaman",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Minion Army Shaman",
+   "name": "召喚軍團 狂徒薩滿",
+   "url": "https://maxroll.gg/poe2/build-guides/minion-army-shaman-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Raging Spirits",
+     "zh": "憤怒狂靈"
+    },
+    {
+     "en": "Volcano",
+     "zh": "火山"
+    },
+    {
+     "en": "Unearth",
+     "zh": "屍術矢"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Fire Attunement",
+     "zh": "火焰同調"
+    },
+    {
+     "en": "Overabundance I",
+     "zh": "過剩 I"
+    },
+    {
+     "en": "Unleash",
+     "zh": "釋放"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Pain Offering",
+     "zh": "劇痛獻祭"
+    },
+    {
+     "en": "Elemental Weakness",
+     "zh": "元素要害"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Despair",
+     "zh": "絕望"
+    },
+    {
+     "en": "Convalescence",
+     "zh": "恢復期"
+    },
+    {
+     "en": "Wolf Pack",
+     "zh": "召喚惡狼"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Enfolding Dawn",
+     "zh": "晨曦之擁"
+    },
+    {
+     "en": "Bones of Ullr",
+     "zh": "烏勒爾之骨"
+    },
+    {
+     "en": "Prism Guardian",
+     "zh": "元素的庇護"
+    },
+    {
+     "en": "Cadigan's Epiphany",
+     "zh": "卡迪根的頓悟"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Chaos Inoculation",
+     "zh": "異靈之體"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "Sacred Flow",
+     "zh": "神聖流向"
+    },
+    {
+     "en": "Reactive Growth",
+     "zh": "反應性生長"
+    },
+    {
+     "en": "Avatar of Evolution",
+     "zh": "演化化身"
+    },
+    {
+     "en": "Wisdom of the Maji",
+     "zh": "聖賢智慧"
+    }
+   ],
+   "weapon": "權杖",
+   "defence": "堆能量護盾、格擋、「反應性生長」、「演化化身」，約 83 等走異靈之體",
+   "play": "與召喚巫妖同樣的軍團打法，中期轉異靈之體。",
+   "pros": [
+    "非常耐打",
+    "後期畫面較乾淨"
+   ],
+   "cons": [
+    "前期畫面亂"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "shaman_walking_calamity",
+   "cls": "Druid",
+   "asc": "Shaman",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "B"
+   },
+   "en": "Walking Calamity Shaman",
+   "name": "行走災厄 狂徒薩滿",
+   "url": "https://maxroll.gg/poe2/build-guides/walking-calamity-shaman-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Walking Calamity",
+     "zh": "行走災厄"
+    },
+    {
+     "en": "Ferocious Roar",
+     "zh": "兇猛怒吼"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Mark of Siphoning II",
+     "zh": "汲取印記 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Rampage",
+     "zh": "暴怒"
+    },
+    {
+     "en": "Furious Slam",
+     "zh": "狂暴重擊"
+    },
+    {
+     "en": "Molten Crash",
+     "zh": "熔岩破滅"
+    },
+    {
+     "en": "Maul",
+     "zh": "爪擊"
+    },
+    {
+     "en": "Shockwave Totem",
+     "zh": "震波圖騰"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Pounce",
+     "zh": "猛撲"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Cloak of Flame",
+     "zh": "烈炎之袍"
+    },
+    {
+     "en": "Goregirdle",
+     "zh": "血肉束腰"
+    },
+    {
+     "en": "Defiance of Destiny",
+     "zh": "拒絕命運"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Reactive Growth",
+     "zh": "反應性生長"
+    },
+    {
+     "en": "Sacred Flow",
+     "zh": "神聖流向"
+    },
+    {
+     "en": "Avatar of Evolution",
+     "zh": "演化化身"
+    },
+    {
+     "en": "Wisdom of the Maji",
+     "zh": "聖賢智慧"
+    }
+   ],
+   "weapon": "魔符",
+   "defence": "全身高護甲，「烈炎之袍」＋「演化化身」（65% 物理改為元素承受）、「反應性生長」",
+   "play": "每 30 秒維持 3 個增益，隕石雨自動清圖；打王用「暴怒」或「狂暴重擊」。",
+   "pros": [
+    "耐打",
+    "清圖與單體平衡"
+   ],
+   "cons": [
+    "要一直維持增益",
+    "裝備貴",
+    "魔力問題"
+   ],
+   "budget": "高",
+   "warn": ""
+  },
+  {
+   "id": "druid_wolf",
+   "cls": "Druid",
+   "asc": "Shaman",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "A"
+   },
+   "en": "Wolf Druid",
+   "name": "狼形德魯伊（方向）",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
+   "patch": "1.0 開服前推測",
+   "main": [],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "魔符",
+   "defence": "",
+   "play": "冰凍連段的近戰變身流。",
+   "pros": [
+    "冰凍控場"
+   ],
+   "cons": [
+    "打肉的稀有怪吃力",
+    "後期魔力消耗高"
+   ],
+   "budget": "",
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+  },
+  {
+   "id": "oracle_lunar_assault",
+   "cls": "Druid",
+   "asc": "Oracle",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "C"
+   },
+   "en": "Lunar Assault Werewolf Oracle",
+   "name": "月光突襲 狼人 天啟先知",
+   "url": "https://maxroll.gg/poe2/build-guides/lunar-assault-werewolf-oracle-build-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Lunar Assault",
+     "zh": "月光突襲"
+    },
+    {
+     "en": "Shred",
+     "zh": "裂碎"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Rage III",
+     "zh": "盛怒 III"
+    },
+    {
+     "en": "Ice Bite II",
+     "zh": "霜咬 II"
+    },
+    {
+     "en": "Bhatair's Vengeance",
+     "zh": "瓦特爾的復仇"
+    },
+    {
+     "en": "Culmination II",
+     "zh": "頂點 II"
+    },
+    {
+     "en": "Armour Break III",
+     "zh": "護甲破壞 III"
+    },
+    {
+     "en": "Cannibalism II",
+     "zh": "食人 II"
+    },
+    {
+     "en": "Vitality II",
+     "zh": "活力 II"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Lunar Blessing",
+     "zh": "月光賜福"
+    },
+    {
+     "en": "Pounce",
+     "zh": "猛撲"
+    },
+    {
+     "en": "Savage Fury",
+     "zh": "殘猛狂怒"
+    },
+    {
+     "en": "Arctic Howl",
+     "zh": "極地狂嚎"
+    },
+    {
+     "en": "Cross Slash",
+     "zh": "縱橫劈斬"
+    },
+    {
+     "en": "Rend",
+     "zh": "撕扯"
+    },
+    {
+     "en": "Frost Bomb",
+     "zh": "寒霜爆"
+    },
+    {
+     "en": "Herald of Ice",
+     "zh": "冰霜之捷"
+    },
+    {
+     "en": "Berserk",
+     "zh": "狂戰"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Cloak of Flame",
+     "zh": "烈炎之袍"
+    },
+    {
+     "en": "Goregirdle",
+     "zh": "血肉束腰"
+    },
+    {
+     "en": "Defiance of Destiny",
+     "zh": "拒絕命運"
+    },
+    {
+     "en": "Sine Aequo",
+     "zh": "無與倫比"
+    },
+    {
+     "en": "Sacrosanctum",
+     "zh": "神聖殿堂"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Tribal Fury",
+     "zh": "部落之怒"
+    }
+   ],
+   "ascOrder": [
+    {
+     "en": "The Unseen Path",
+     "zh": "未見之道"
+    },
+    {
+     "en": "The Lesser Harm",
+     "zh": "微小損害"
+    },
+    {
+     "en": "Forced Outcome",
+     "zh": "強制結果"
+    },
+    {
+     "en": "Entwined Realities",
+     "zh": "虛實交織"
+    }
+   ],
+   "weapon": "魔符（第一組狼人，第二組飛龍）",
+   "defence": "「烈炎之袍」（物理轉火焰）、「血肉束腰」、「拒絕命運」、傷害回補為生命",
+   "play": "用「月光突襲」與「極地狂嚎」冰凍，再對冰凍目標放「裂碎」。",
+   "pros": [
+    "節奏快",
+    "什麼都能冰住"
+   ],
+   "cons": [
+    "循環複雜",
+    "防禦偏低"
+   ],
+   "budget": "",
+   "warn": ""
+  },
+  {
+   "id": "oracle_entangle",
+   "cls": "Druid",
+   "asc": "Oracle",
+   "tags": [
+    "start",
+    "end"
+   ],
+   "tier": {
+    "Maxroll": "A"
+   },
+   "en": "Entangle Oracle",
+   "name": "纏繞 天啟先知",
+   "url": "https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide",
+   "patch": "0.5.5（已封存）",
+   "main": [
+    {
+     "en": "Entangle",
+     "zh": "纏繞"
+    },
+    {
+     "en": "Thunderstorm",
+     "zh": "閃電風暴"
+    },
+    {
+     "en": "Thrashing Vines",
+     "zh": "藤蔓痛打"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Accelerated Growth II",
+     "zh": "飛速生長II"
+    },
+    {
+     "en": "Prolonged Duration II",
+     "zh": "延長持續時間 II"
+    },
+    {
+     "en": "Supercritical",
+     "zh": "超暴擊"
+    },
+    {
+     "en": "Zenith II",
+     "zh": "極盛 II"
+    },
+    {
+     "en": "Efficiency II",
+     "zh": "效率 II"
+    },
+    {
+     "en": "Uruk's Smelting",
+     "zh": "厄羅克的鍛鍊"
+    },
+    {
+     "en": "Uul-Netol's Embrace",
+     "zh": "烏爾尼多的擁抱"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Volcano",
+     "zh": "火山"
+    },
+    {
+     "en": "Temporal Chains",
+     "zh": "時空鎖鏈"
+    },
+    {
+     "en": "Archmage",
+     "zh": "大法師"
+    },
+    {
+     "en": "Living Lightning",
+     "zh": "活體閃電"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Idol of Uldurn",
+     "zh": "奧敦塑像"
+    },
+    {
+     "en": "Tecrod's Gaze",
+     "zh": "特克羅德的邪眼"
+    },
+    {
+     "en": "Undying Hate",
+     "zh": "不朽恨意"
+    }
+   ],
+   "notables": [
+    {
+     "en": "Wildsurge Incantation",
+     "zh": "荒野湧浪咒"
+    },
+    {
+     "en": "Mind Over Matter",
+     "zh": "心靈昇華"
+    },
+    {
+     "en": "Eldritch Battery",
+     "zh": "異能魔力"
+    }
+   ],
+   "ascOrder": [],
+   "weapon": "長杖＋高寶石等級項鍊，第二組放「殘酷塑像」",
+   "defence": "前期護甲，後期「心靈昇華」＋「異能魔力」",
+   "play": "疊「纏繞」（上限 12），上面放「閃電風暴」，稀有怪與王用「藤蔓痛打」。",
+   "pros": [
+    "清圖輕鬆",
+    "自動瞄準",
+    "開荒便宜"
+   ],
+   "cons": [
+    "畫面亂",
+    "頂級首領需要投資"
+   ],
+   "budget": "低",
+   "warn": "Maxroll 已把這篇攻略封存，內文是 0.5.5 版；1.0 昇華排名中天啟先知仍為 A。"
+  },
+  {
+   "id": "shadow_dagger",
+   "cls": "Shadow",
+   "asc": "Assassin",
+   "tags": [
+    "level"
+   ],
+   "tier": {},
+   "en": "Dagger Shadow (Leveling)",
+   "name": "匕首 暗影刺客（升級路線）",
+   "url": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+   "patch": "1.0",
+   "main": [
+    {
+     "en": "Shroud",
+     "zh": "暗影斗篷"
+    },
+    {
+     "en": "Viper Strike",
+     "zh": "毒蛇打擊"
+    },
+    {
+     "en": "Blade of Night",
+     "zh": "夜刃"
+    },
+    {
+     "en": "Eclipse",
+     "zh": "日蝕"
+    }
+   ],
+   "supports": [
+    {
+     "en": "Ancestral Call I",
+     "zh": "先祖怒嚎 I"
+    },
+    {
+     "en": "Brutality I",
+     "zh": "野性殘暴 I"
+    },
+    {
+     "en": "Rage I",
+     "zh": "盛怒 I"
+    }
+   ],
+   "skills": [
+    {
+     "en": "Cluster Trap",
+     "zh": "集束陷阱"
+    },
+    {
+     "en": "Ghost Dance",
+     "zh": "鬼魂之舞"
+    },
+    {
+     "en": "Ethereal Knives",
+     "zh": "虛空匕首"
+    }
+   ],
+   "uniques": [
+    {
+     "en": "Blackheart",
+     "zh": "幽暗之語"
+    },
+    {
+     "en": "Goldrim",
+     "zh": "金縷帽"
+    },
+    {
+     "en": "Foxshade",
+     "zh": "狐毛鎧"
+    }
+   ],
+   "notables": [],
+   "ascOrder": [
+    {
+     "en": "Reaper's Touch",
+     "zh": "死神之觸"
+    },
+    {
+     "en": "Veil of Night",
+     "zh": "夜幕遮蔽"
+    },
+    {
+     "en": "Dark Fortune",
+     "zh": "漆黑餽贈"
+    },
+    {
+     "en": "Soul Collector",
+     "zh": "魂魄蒐集者"
+    },
+    {
+     "en": "Prospero's Blade",
+     "zh": "普洛斯彼羅之刃"
+    }
+   ],
+   "weapon": "匕首（第一組），陷阱（第二組）",
+   "defence": "隱匿避開偵測、伏擊位移、黑暗、生命與抗性、「鬼魂之舞」",
+   "play": "「暗影斗篷」進入隱匿後伏擊，用「毒蛇打擊」或「夜刃」出手，陷阱造成穿刺。",
+   "pros": [
+    "升級強",
+    "機動性高"
+   ],
+   "cons": [],
+   "budget": "不需要傳奇",
+   "warn": ""
+  },
+  {
+   "id": "infiltrator_trap",
+   "cls": "Shadow",
+   "asc": "Infiltrator",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "看好"
+   },
+   "en": "Infiltrator Trap Shadow",
+   "name": "陷阱 潛伏者（預覽）",
+   "url": "https://arpgmeta.com/poe-2-shadow-infiltrator-trap-build/",
+   "patch": "1.0 開服前預覽",
+   "main": [
+    {
+     "en": "Cluster Trap",
+     "zh": "集束陷阱"
+    }
+   ],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "",
+   "defence": "",
+   "play": "放置「伊薩羅原型機」圖騰，疊陷阱後反覆引爆。ARPG Meta 列為最看好的新職業方向，但變數最大。",
+   "pros": [
+    "潛伏者目前天梯人數第二多"
+   ],
+   "cons": [
+    "開服前預覽，數值未確認",
+    "沒有公開資料"
+   ],
+   "budget": "",
+   "warn": "這是開服前的預覽文章，昇華技能數值尚未確認。"
+  },
+  {
+   "id": "knight_direction",
+   "cls": "Duelist",
+   "asc": "Knight",
+   "tags": [
+    "theory"
+   ],
+   "tier": {
+    "ARPG Meta": "A"
+   },
+   "en": "Knight Duelist",
+   "name": "斷罪驍騎（方向）",
+   "url": "https://arpgmeta.com/poe-2-builds-tier-list/",
+   "patch": "1.0 開服前推測",
+   "main": [],
+   "supports": [],
+   "skills": [],
+   "uniques": [],
+   "notables": [],
+   "ascOrder": [],
+   "weapon": "",
+   "defence": "",
+   "play": "1.0 全新昇華，沒有任何資料。有攻略站把旋風斬清圖＋重擊姿態打王的路線列為 S。決鬥者目前是 poe.ninja 天梯人數最多的職業。",
+   "pros": [
+    "天梯最熱門的職業"
+   ],
+   "cons": [
+    "沒有完整攻略"
+   ],
+   "budget": "",
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+  }
+ ],
+ "campaign": [
+  {
+   "id": "a1_beira",
+   "act": 1,
+   "area": "皆伐",
+   "how": "擊敗 腐敗獸群．貝伊拉，右鍵使用「凜冬狼的頭顱」",
+   "reward": "+10% 冰冷抗性",
+   "kind": "res"
+  },
+  {
+   "id": "a1_crowbell",
+   "act": 1,
+   "area": "獵場",
+   "how": "擊敗 鴉鈴，使用掉落的「專精之書」",
+   "reward": "+2 武器套裝天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a1_king",
+   "act": 1,
+   "area": "弗雷索恩",
+   "how": "點亮祭壇召喚並擊敗 迷霧之王，打破「寶石花顱骨」",
+   "reward": "+30 精魂",
+   "kind": "spirit"
+  },
+  {
+   "id": "a1_lute",
+   "act": 1,
+   "area": "奧格姆農地",
+   "how": "找到「烏娜的魯特琴」交還給 烏娜（支線「遺失的魯特琴」）",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a1_candlemass",
+   "act": 1,
+   "area": "奧格姆宅第",
+   "how": "擊敗 存活儀式．燭光，使用「燭光精髓」",
+   "reward": "+20 最大生命",
+   "kind": "life"
+  },
+  {
+   "id": "a2_kabala",
+   "act": 2,
+   "area": "凱斯城",
+   "how": "擊敗 蟒蛇女王．卡巴拉（同時取得「卡巴拉部落聖物」）",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a2_relic",
+   "act": 2,
+   "area": "泰坦之谷",
+   "how": "把「卡巴拉部落聖物」（凱斯城）與「太陽部落聖物」（骨坑）放到祭壇（支線「遠古誓言」）",
+   "reward": "+1 護符欄位，並二選一：護符充能獲得增加 30%／護符效果持續時間增加 30%",
+   "kind": "choice",
+   "note": "各攻略站對選項與能否更換說法不一，以遊戲內顯示為準。"
+  },
+  {
+   "id": "a2_letter",
+   "act": 2,
+   "area": "戴斯哈",
+   "how": "在被遺棄的恐喙鳥旁找到「遺書」，交給 夏布林（支線「傳統的代價」）",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a2_garukhan",
+   "act": 2,
+   "area": "戴斯哈尖塔",
+   "how": "找到並點擊 卡洛翰的姐妹 祭壇",
+   "reward": "+10% 閃電抗性",
+   "kind": "res"
+  },
+  {
+   "id": "a3_silverfist",
+   "act": 3,
+   "area": "叢林遺跡",
+   "how": "擊敗 神威銀拳",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a3_venom",
+   "act": 3,
+   "area": "劇毒墓穴",
+   "how": "找到「屍蛇毒液」交給 瑟維（支線「滑行死者」），三選一劇毒藥水",
+   "reward": "三選一：暈眩門檻增加 25%／元素異常狀態門檻增加 30%／魔力回復率增加 25%",
+   "kind": "choice",
+   "note": "poe2db 標示選了不可變更。"
+  },
+  {
+   "id": "a3_ignagduk",
+   "act": 3,
+   "area": "阿札克泥沼",
+   "how": "擊敗 沼澤女巫．尹娜杜克，打破「傑洛特顱骨」（支線「部落復仇」）",
+   "reward": "+30 精魂",
+   "kind": "spirit"
+  },
+  {
+   "id": "a3_blackjaw",
+   "act": 3,
+   "area": "吉卡尼的機械迷城",
+   "how": "擊敗 遺忘的黑顎（需要小型靈魂核心開門），使用「火焰核心」",
+   "reward": "+10% 火焰抗性",
+   "kind": "res"
+  },
+  {
+   "id": "a3_heart",
+   "act": 3,
+   "area": "阿戈拉",
+   "how": "在奧札爾打怪直到掉落「犧牲之心」，到阿戈拉的血祭壇獻祭",
+   "reward": "+2 天賦點數",
+   "kind": "sp",
+   "note": "錯過的話：回第三章城鎮往下傳送到淹沒之城，再傳回高地神塔營地，就會回到過去的城鎮，可再進阿戈拉。"
+  },
+  {
+   "id": "a4_blind_beast",
+   "act": 4,
+   "area": "金氏島",
+   "how": "擊敗 眼盲巨獸（支線「眼盲巨獸」）",
+   "reward": "硫酸藥劑：+10% 閃電抗性",
+   "kind": "res",
+   "unsure": true,
+   "note": "各站對此處獎勵的記載不一（另有說法是天賦點或高階空白符文），以遊戲內顯示為準。"
+  },
+  {
+   "id": "a4_omniphobia",
+   "act": 4,
+   "area": "旅程之末",
+   "how": "擊敗 恐懼造物．歐姆弗畢亞，取得「纏繞迷霧之書」（主線「暗黑迷霧」）",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a4_tests",
+   "act": 4,
+   "area": "亡者之殿",
+   "how": "完成塔赫亞、塔薩里奧、拿馬乎三個考驗，帶空白刺青到悉妮蔻拉圖騰",
+   "reward": "三個刺青各二選一：+5 敏捷 或 +5% 閃電抗性／+5 智慧 或 +5% 冰冷抗性／+5 力量 或 +5% 火焰抗性",
+   "kind": "choice",
+   "note": "刺青使用後不可更換。"
+  },
+  {
+   "id": "a4_ancestors",
+   "act": 4,
+   "area": "祖靈的試煉",
+   "how": "完成祖靈的試煉（擊敗 白之亞瑪），與 悉妮蔻拉 對話取得「悉妮蔻拉的刺青」",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a4_hinekora",
+   "act": 4,
+   "area": "悉妮蔻拉之眼",
+   "how": "三個考驗後，在區域後段的娜瓦莉憩地祭壇領取",
+   "reward": "最大魔力增加 5%",
+   "kind": "life"
+  },
+  {
+   "id": "a4_justice",
+   "act": 4,
+   "area": "廢棄監獄",
+   "how": "在監獄的禮拜堂側翼找到 正義女神",
+   "reward": "二選一：藥劑的生命恢復增加 30%／藥劑的魔力恢復增加 30%",
+   "kind": "choice"
+  },
+  {
+   "id": "a4_shark",
+   "act": 4,
+   "area": "瓦卡帕努島",
+   "how": "擊敗 大白鯊，把「鯊魚鰭」交給 凱馬拿（支線「部落藥術」）",
+   "reward": "二選一：岡姆的教誨（全域護甲、閃避與能量護盾增加 30%）／萊基亞塔的教誨（15% 護甲套用至元素傷害、獲得等同 12% 閃避值的偏斜值、能量護盾更快 12% 開始充能）",
+   "kind": "choice"
+  },
+  {
+   "id": "a5_cisterns",
+   "act": 5,
+   "area": "蓄水池",
+   "how": "支線「恢復補給線」：清掉水車上的蟲巢，再使用 艾爾維尼 給的「神秘藥罈」",
+   "reward": "最大生命增加 5%",
+   "kind": "life"
+  },
+  {
+   "id": "a5_thrax",
+   "act": 5,
+   "area": "大競技場",
+   "how": "擊敗 特拉特斯獨眼巨人．薩克斯，回城完成支線「親愛的維洛妮卡」取得「專精之書」",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a5_armando",
+   "act": 5,
+   "area": "逸樂之窟",
+   "how": "擊敗 墮落邪豬．歐爾曼多（支線「快樂與痛苦」）",
+   "reward": "+2 天賦點數",
+   "kind": "sp",
+   "unsure": true,
+   "note": "games.gg、metabot 記載這裡掉專精之書；但遊戲任務資料中「快樂與痛苦」的獎勵是盜賊之印 ×5，poe2dex 也說第五章第二本書在別處。以遊戲內為準。"
+  },
+  {
+   "id": "a5_blighted",
+   "act": 5,
+   "area": "凋落陵墓",
+   "how": "支線「凋落者」：擊敗陵墓深處的首領，打破「寶石殼顱骨」",
+   "reward": "+40 精魂",
+   "kind": "spirit"
+  },
+  {
+   "id": "a5_chaos",
+   "act": 5,
+   "area": "高階聖堂莊園",
+   "how": "在莊園圖書室找到一本書並閱讀",
+   "reward": "+5% 混沌抗性",
+   "kind": "res",
+   "unsure": true,
+   "note": "只有一個網站記載，尚未交叉確認。"
+  },
+  {
+   "id": "a6_oriana",
+   "act": 6,
+   "area": "歐莉雅娜之夢",
+   "how": "擊敗 支離破碎．歐莉雅娜，使用「專精之書」",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  },
+  {
+   "id": "a6_beast",
+   "act": 6,
+   "area": "夢魘核心",
+   "how": "擊敗最終首領「巨獸」後，到高地神塔庇護所與 多里亞尼 對話取得「專精之書」",
+   "reward": "+2 天賦點數",
+   "kind": "sp"
+  }
+ ],
+ "campaignNotes": [
+  "1.0 已移除搶先體驗版的三個「間章」（狼之要塞、卡里交匯道、庫萊亞村等區域在 1.0 遊戲資料中已不存在），原本萊塔拉的 +40 精魂改到第五章凋落陵墓。",
+  "所有天賦點都是「武器套裝天賦點數」，可用在兩組武器的專精。",
+  "在聊天框輸入 /passives 可以查看已經領到哪些劇情天賦點。",
+  "第五、六章是 1.0 新內容，各攻略站的整理還在補齊；標示「待確認」的項目請以遊戲內顯示為準。",
+  "異界地圖後還有死境探險的四種恩惠：奧爾羅斯（+1 天賦點）、沃拉娜（+5% 全元素抗性）、烏特雷（+10 精魂）、梅德偉（最大生命與魔力增加 5%）。"
+ ]
+}
