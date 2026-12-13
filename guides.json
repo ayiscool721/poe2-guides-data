@@ -1,8 +1,13 @@
 {
+ "linksInfo": {
+  "captured": "2026-12-13",
+  "league": "Conquerors of Wraeclast",
+  "source": "poe.ninja 天梯（昇華＋技能篩選的 LINKED GEMS）"
+ },
  "version": "1.0.0",
  "league": "Conquerors of Wraeclast",
  "leagueUrl": "conquerorsofwraeclast",
- "updated": "2026-12-13 02:42",
+ "updated": "2026-12-13 15:17",
  "sources": [
   {
    "name": "Maxroll 1.0 起手 BD 排名",
@@ -404,7 +409,275 @@
     "極後期的成長上限較低"
    ],
    "budget": "低",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shield Wall",
+      "zh": "盾牆"
+     },
+     "n": 637,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 79,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 26,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Fortifying Cry",
+      "zh": "堅韌之吼"
+     },
+     "n": 457,
+     "gems": [
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Pure Brutality",
+       "zh": "純粹殘暴",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Infernal Cry",
+      "zh": "煉獄戰吼"
+     },
+     "n": 330,
+     "gems": [
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 94,
+       "guide": false
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 79,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Lifetap",
+       "zh": "活栓",
+       "pct": 13,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sunder",
+      "zh": "大地震擊"
+     },
+     "n": 101,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Leap Slam",
+      "zh": "躍擊"
+     },
+     "n": 83,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Holy Descent",
+       "zh": "神聖降臨",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Cadence",
+       "zh": "終止",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Crater",
+       "zh": "隕石坑",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Shield Charge",
+      "zh": "重盾衝鋒"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "War Banner",
+      "zh": "戰爭之旗"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Ahn's Citadel",
+     "zh": "漢恩的城塞"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Daresso's Passion",
+     "zh": "德瑞索的熱情"
+    },
+    {
+     "en": "Concentrated Area",
+     "zh": "集中範圍"
+    }
+   ]
   },
   {
    "id": "titan_shield_wall",
@@ -524,7 +797,236 @@
     "極後期成長較有限"
    ],
    "budget": "低",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shield Wall",
+      "zh": "盾牆"
+     },
+     "n": 119,
+     "gems": [
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 30,
+       "guide": true
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 29,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ferocious Roar",
+      "zh": "兇猛怒吼"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Infernal Cry",
+      "zh": "煉獄戰吼"
+     },
+     "n": 532,
+     "gems": [
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 85,
+       "guide": true
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 77,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sunder",
+      "zh": "大地震擊"
+     },
+     "n": 745,
+     "gems": [
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Fist of War II",
+       "zh": "拳霸 II",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 26,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Leap Slam",
+      "zh": "躍擊"
+     },
+     "n": 289,
+     "gems": [
+      {
+       "en": "Crater",
+       "zh": "隕石坑",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Fist of War II",
+       "zh": "拳霸 II",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Holy Descent",
+       "zh": "神聖降臨",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Shield Charge",
+      "zh": "重盾衝鋒"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "War Banner",
+      "zh": "戰爭之旗"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Ahn's Citadel",
+     "zh": "漢恩的城塞"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Enraged Warcry II",
+     "zh": "激怒戰吼 II"
+    },
+    {
+     "en": "Daresso's Passion",
+     "zh": "德瑞索的熱情"
+    },
+    {
+     "en": "Close Combat II",
+     "zh": "近身戰 II"
+    }
+   ]
   },
   {
    "id": "titan_boneshatter",
@@ -645,7 +1147,291 @@
     "打完一群怪之後的空檔比較危險"
    ],
    "budget": "低",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Boneshatter",
+      "zh": "碎骨"
+     },
+     "n": 76,
+     "gems": [
+      {
+       "en": "Impact Shockwave",
+       "zh": "衝擊震波",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Stunforged",
+       "zh": "暈眩斷造",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Leap Slam",
+      "zh": "躍擊"
+     },
+     "n": 289,
+     "gems": [
+      {
+       "en": "Crater",
+       "zh": "隕石坑",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Fist of War II",
+       "zh": "拳霸 II",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Holy Descent",
+       "zh": "神聖降臨",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Earthshatter",
+      "zh": "碎地重擊"
+     },
+     "n": 295,
+     "gems": [
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 80,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Fist of War III",
+       "zh": "拳霸 III",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Hammer of the Gods",
+      "zh": "眾神之錘"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Infernal Cry",
+      "zh": "煉獄戰吼"
+     },
+     "n": 532,
+     "gems": [
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 77,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Seismic Cry",
+      "zh": "裂地戰吼"
+     },
+     "n": 34,
+     "gems": [
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Overpowering Fury",
+       "zh": "壓倒性狂怒",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Perfect Strike",
+      "zh": "完美打擊"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Shockwave Totem",
+      "zh": "震波圖騰"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ash",
+      "zh": "灰燼之捷"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Brink I",
+     "zh": "邊緣 I"
+    },
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Window of Opportunity I",
+     "zh": "機會之窗 I"
+    },
+    {
+     "en": "Fire Infusion",
+     "zh": "火焰灌注"
+    },
+    {
+     "en": "Lifetap",
+     "zh": "活栓"
+    }
+   ]
   },
   {
    "id": "warbringer_boneshatter",
@@ -682,7 +1468,102 @@
    "pros": [],
    "cons": [],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Boneshatter",
+      "zh": "碎骨"
+     },
+     "n": 23,
+     "gems": [
+      {
+       "en": "Impact Shockwave",
+       "zh": "衝擊震波",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Stunforged",
+       "zh": "暈眩斷造",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Armour Explosion",
+       "zh": "護甲爆破",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Leap Slam",
+      "zh": "躍擊"
+     },
+     "n": 83,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Holy Descent",
+       "zh": "神聖降臨",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Cadence",
+       "zh": "終止",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Crater",
+       "zh": "隕石坑",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "warrior_totem_block",
@@ -715,7 +1596,9 @@
     "沒有完整攻略"
    ],
    "budget": "",
-   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。",
+   "links": [],
+   "guideOnly": []
   },
   {
    "id": "deadeye_ice_shot",
@@ -835,7 +1718,270 @@
     "怕持續傷害"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Ice Shot",
+      "zh": "冰霜射擊"
+     },
+     "n": 3983,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 98,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 88,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Fork",
+       "zh": "分裂",
+       "pct": 72,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 20,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Snipe",
+      "zh": "狙擊"
+     },
+     "n": 3779,
+     "gems": [
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 95,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 91,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 74,
+       "guide": false
+      },
+      {
+       "en": "Window of Opportunity I",
+       "zh": "機會之窗 I",
+       "pct": 53,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wind Dancer",
+      "zh": "風魔舞者"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Tornado Shot",
+      "zh": "龍捲射擊"
+     },
+     "n": 2601,
+     "gems": [
+      {
+       "en": "Overabundance II",
+       "zh": "過剩 II",
+       "pct": 89,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Durability II",
+       "zh": "耐久 II",
+       "pct": 29,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Escape Shot",
+      "zh": "逃脫之矢"
+     },
+     "n": 22,
+     "gems": [
+      {
+       "en": "Freeze",
+       "zh": "冰凍",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Deep Freeze",
+       "zh": "深度冰凍",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ice-Tipped Arrows",
+      "zh": "冰鏃箭矢"
+     },
+     "n": 2118,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 87,
+       "guide": false
+      },
+      {
+       "en": "Short Fuse I",
+       "zh": "易怒 I",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 21,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Barrage",
+      "zh": "彈幕"
+     },
+     "n": 977,
+     "gems": [
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Heightened Charges",
+       "zh": "能量球增強",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Rakiata's Flow",
+     "zh": "萊基亞塔的流動"
+    }
+   ]
   },
   {
    "id": "deadeye_lightning_arrow",
@@ -874,7 +2020,56 @@
     "比冰霜射擊需要更多裝備投資（ARPG Meta）"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Lightning Arrow",
+      "zh": "閃電箭矢"
+     },
+     "n": 977,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 92,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 88,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Fork",
+       "zh": "分裂",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Charged Shots II",
+       "zh": "充能射擊 II",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "deadeye_glacial_lance",
@@ -1015,7 +2210,282 @@
     "需要後期裝備"
    ],
    "budget": "",
-   "warn": "攻略作者註明後期內容與新天賦樹仍在更新中。"
+   "warn": "攻略作者註明後期內容與新天賦樹仍在更新中。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Glacial Lance",
+      "zh": "冰川之槍"
+     },
+     "n": 20,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 100,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 70,
+       "guide": false
+      },
+      {
+       "en": "Ricochet II",
+       "zh": "彈射 II",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 20,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Barrage",
+      "zh": "彈幕"
+     },
+     "n": 977,
+     "gems": [
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Heightened Charges",
+       "zh": "能量球增強",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Twister",
+      "zh": "旋風"
+     },
+     "n": 18,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 94,
+       "guide": false
+      },
+      {
+       "en": "Projectile Acceleration",
+       "zh": "投射物加速",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Elemental Penetration",
+       "zh": "元素穿透",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Whirling Slash",
+      "zh": "迴旋斬"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Parry",
+      "zh": "招架"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Fangs of Frost",
+      "zh": "刺骨寒冰"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ice-Tipped Arrows",
+      "zh": "冰鏃箭矢"
+     },
+     "n": 2118,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 87,
+       "guide": false
+      },
+      {
+       "en": "Short Fuse I",
+       "zh": "易怒 I",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 21,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pounce",
+      "zh": "猛撲"
+     },
+     "n": 72,
+     "gems": [
+      {
+       "en": "Freezing Mark",
+       "zh": "冰凍印記",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 60,
+       "guide": true
+      },
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Voltaic Mark",
+       "zh": "電流印記",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Mirage Deadeye",
+      "zh": "幻影銳眼"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Frost Nexus",
+     "zh": "冰霜匯聚"
+    },
+    {
+     "en": "Refraction II",
+     "zh": "折射 II"
+    },
+    {
+     "en": "Khatal's Rejuvenation",
+     "zh": "卡塔爾的恢復"
+    },
+    {
+     "en": "Rakiata's Flow",
+     "zh": "萊基亞塔的流動"
+    },
+    {
+     "en": "Vitality II",
+     "zh": "活力 II"
+    }
+   ]
   },
   {
    "id": "pathfinder_poisonburst",
@@ -1130,7 +2600,270 @@
     "前期單體偏弱"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Poisonburst Arrow",
+      "zh": "毒爆箭矢"
+     },
+     "n": 892,
+     "gems": [
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 87,
+       "guide": false
+      },
+      {
+       "en": "Bursting Plague",
+       "zh": "爆裂瘟疫",
+       "pct": 67,
+       "guide": true
+      },
+      {
+       "en": "Fork",
+       "zh": "分裂",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Escalating Poison",
+       "zh": "遞增之毒",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Plague",
+      "zh": "瘟疫之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Gas Arrow",
+      "zh": "毒氣箭矢"
+     },
+     "n": 794,
+     "gems": [
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 73,
+       "guide": false
+      },
+      {
+       "en": "Persistent Ground II",
+       "zh": "持續地面 II",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Encroaching Ground",
+       "zh": "進逼地面",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Toxic Growth",
+      "zh": "毒素植栽"
+     },
+     "n": 876,
+     "gems": [
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 92,
+       "guide": false
+      },
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 80,
+       "guide": false
+      },
+      {
+       "en": "Escalating Poison",
+       "zh": "遞增之毒",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Long Fuse II",
+       "zh": "長引線 II",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Arakaali's Lust",
+       "zh": "艾爾卡莉之慾",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Vine Arrow",
+      "zh": "藤蔓箭矢"
+     },
+     "n": 451,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Swift Affliction II",
+       "zh": "極速苦痛 II",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 13,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 23,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 74,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Ritualistic Curse",
+       "zh": "儀式詛咒",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Chaos Mastery",
+       "zh": "混沌專精",
+       "pct": 30,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wind Dancer",
+      "zh": "風魔舞者"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ghost Dance",
+      "zh": "鬼魂之舞"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Withering Presence",
+      "zh": "凋零光環"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "pathfinder_concoction",
@@ -1171,7 +2904,65 @@
     "尚未經過大規模實測"
    ],
    "budget": "",
-   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shattering Concoction",
+      "zh": "粉碎混合物"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Explosive Concoction",
+      "zh": "爆裂物"
+     },
+     "n": 377,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 98,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 94,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 70,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Fire Mastery",
+       "zh": "火焰專精",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "spirit_walker_minion_army",
@@ -1327,7 +3118,230 @@
     "需要特定傳奇"
    ],
    "budget": "洗點約 5,000–7,000 金幣",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Tame Beast",
+      "zh": "馴獸"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Wolf Pack",
+      "zh": "召喚惡狼"
+     },
+     "n": 158,
+     "gems": [
+      {
+       "en": "Loyalty",
+       "zh": "忠誠",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Last Gasp",
+       "zh": "臨終恐息",
+       "pct": 36,
+       "guide": true
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 30,
+       "guide": true
+      },
+      {
+       "en": "Deathmarch",
+       "zh": "死亡行進",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 21,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pain Offering",
+      "zh": "劇痛獻祭"
+     },
+     "n": 403,
+     "gems": [
+      {
+       "en": "Danse Macabre",
+       "zh": "骷髏之舞",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Sacrificial Offering",
+       "zh": "犧牲奉獻",
+       "pct": 60,
+       "guide": false
+      },
+      {
+       "en": "Meat Shield II",
+       "zh": "肉盾 II",
+       "pct": 48,
+       "guide": false
+      },
+      {
+       "en": "Elemental Army",
+       "zh": "元素軍隊",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 41,
+     "gems": [
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 59,
+       "guide": true
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 41,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ghost Dance",
+      "zh": "鬼魂之舞"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Freezing Mark",
+      "zh": "冰凍印記"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sniper's Mark",
+      "zh": "狙擊者印記"
+     },
+     "n": 249,
+     "gems": [
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Mark for Death I",
+       "zh": "死亡標記 I",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 45,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ravenous Swarm",
+      "zh": "貪婪蟲群"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Dialla's Desire",
+     "zh": "達拉的渴望"
+    },
+    {
+     "en": "Uul-Netol's Embrace",
+     "zh": "烏爾尼多的擁抱"
+    }
+   ]
   },
   {
    "id": "amazon_lightning_spear",
@@ -1470,7 +3484,317 @@
     "前期較脆"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Lightning Spear",
+      "zh": "閃電長矛"
+     },
+     "n": 301,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 97,
+       "guide": false
+      },
+      {
+       "en": "Volt",
+       "zh": "電壓",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Fork",
+       "zh": "分裂",
+       "pct": 32,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Storm Lance",
+      "zh": "風暴之槍"
+     },
+     "n": 253,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 92,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 39,
+       "guide": true
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 28,
+       "guide": true
+      },
+      {
+       "en": "Volt",
+       "zh": "電壓",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Explosive Spear",
+      "zh": "爆炸長矛"
+     },
+     "n": 240,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 70,
+       "guide": true
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 68,
+       "guide": true
+      },
+      {
+       "en": "Short Fuse I",
+       "zh": "易怒 I",
+       "pct": 48,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sniper's Mark",
+      "zh": "狙擊者印記"
+     },
+     "n": 106,
+     "gems": [
+      {
+       "en": "Mark of Siphoning II",
+       "zh": "汲取印記 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Charge Profusion II",
+       "zh": "充能滿盈 II",
+       "pct": 60,
+       "guide": false
+      },
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Thunder",
+      "zh": "閃電之捷"
+     },
+     "n": 196,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 89,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 52,
+       "guide": true
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wind Dancer",
+      "zh": "風魔舞者"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ghost Dance",
+      "zh": "鬼魂之舞"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Parry",
+      "zh": "招架"
+     },
+     "n": 19,
+     "gems": [
+      {
+       "en": "Shattering Parry",
+       "zh": "碎裂招架",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Steadfast II",
+       "zh": "穩若泰山 II",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Deadly Resolve",
+       "zh": "致死決意",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Relentless Stun",
+       "zh": "無情暈眩",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Vanguard I",
+       "zh": "無懼先鋒 I",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Brink II",
+       "zh": "邊緣 II",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Disengage",
+      "zh": "脫離戰鬥"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Elemental Armament I",
+     "zh": "元素武裝 I"
+    },
+    {
+     "en": "Precision II",
+     "zh": "精準 II"
+    },
+    {
+     "en": "Clarity I",
+     "zh": "清晰 I"
+    }
+   ]
   },
   {
    "id": "ritualist_thorns",
@@ -1611,7 +3935,266 @@
     "依賴核心傳奇"
    ],
    "budget": "中（需核心傳奇）",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Spearfield",
+      "zh": "長矛之錐"
+     },
+     "n": 18,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Rearm I",
+       "zh": "重新佈署 I",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Impale",
+       "zh": "穿刺",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Thunder",
+      "zh": "閃電之捷"
+     },
+     "n": 33,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 79,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 58,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Electrocute",
+       "zh": "電刑",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blasphemy",
+      "zh": "瀆神"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wolf Pack",
+      "zh": "召喚惡狼"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Volcanic Fissure",
+      "zh": "炎火脈動"
+     },
+     "n": 30,
+     "gems": [
+      {
+       "en": "Brambleslam",
+       "zh": "荊棘猛擊",
+       "pct": 100,
+       "guide": false
+      },
+      {
+       "en": "Seismic Upheaval",
+       "zh": "地層動盪",
+       "pct": 100,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 93,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 73,
+       "guide": false
+      },
+      {
+       "en": "Break Endurance",
+       "zh": "打破忍耐",
+       "pct": 40,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sniper's Mark",
+      "zh": "狙擊者印記"
+     },
+     "n": 22,
+     "gems": [
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 91,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 73,
+       "guide": false
+      },
+      {
+       "en": "Mark for Death II",
+       "zh": "死亡標記 II",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Mark of Siphoning II",
+       "zh": "汲取印記 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ancestral Cry",
+      "zh": "先祖戰吼"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Earthshatter",
+      "zh": "碎地重擊"
+     },
+     "n": 21,
+     "gems": [
+      {
+       "en": "Brambleslam",
+       "zh": "荊棘猛擊",
+       "pct": 100,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 86,
+       "guide": false
+      },
+      {
+       "en": "Seismic Upheaval",
+       "zh": "地層動盪",
+       "pct": 81,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Break Endurance",
+       "zh": "打破忍耐",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Thornskin II",
+     "zh": "荊棘之皮 II"
+    },
+    {
+     "en": "Charge Regulation",
+     "zh": "充能調節"
+    },
+    {
+     "en": "Resonance",
+     "zh": "共鳴"
+    },
+    {
+     "en": "Impurity",
+     "zh": "不淨"
+    }
+   ]
   },
   {
    "id": "lich_minion_army",
@@ -1768,7 +4351,453 @@
     "畫面很亂"
    ],
    "budget": "不需要傳奇",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Raging Spirits",
+      "zh": "憤怒狂靈"
+     },
+     "n": 36,
+     "gems": [
+      {
+       "en": "Last Gasp",
+       "zh": "臨終恐息",
+       "pct": 56,
+       "guide": true
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Minion Splash I",
+       "zh": "召喚物擴散I",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 39,
+       "guide": true
+      },
+      {
+       "en": "Muster",
+       "zh": "召集",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 19,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Volcano",
+      "zh": "火山"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Unearth",
+      "zh": "屍術矢"
+     },
+     "n": 44,
+     "gems": [
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration I",
+       "zh": "延長持續時間 I",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Muster",
+       "zh": "召集",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Minion Splash I",
+       "zh": "召喚物擴散I",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Skeletal Arsonist",
+      "zh": "骷髏縱火者"
+     },
+     "n": 16,
+     "gems": [
+      {
+       "en": "Muster",
+       "zh": "召集",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 31,
+       "guide": true
+      },
+      {
+       "en": "Feeding Frenzy I",
+       "zh": "豢養狂熱 I",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 19,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pain Offering",
+      "zh": "劇痛獻祭"
+     },
+     "n": 54,
+     "gems": [
+      {
+       "en": "Danse Macabre",
+       "zh": "骷髏之舞",
+       "pct": 72,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Sacrificial Offering",
+       "zh": "犧牲奉獻",
+       "pct": 59,
+       "guide": false
+      },
+      {
+       "en": "Meat Shield II",
+       "zh": "肉盾 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Elemental Army",
+       "zh": "元素軍隊",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Elemental Weakness",
+      "zh": "元素要害"
+     },
+     "n": 68,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Spell Cascade",
+       "zh": "秘能爆發",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 45,
+     "gems": [
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Spell Echo",
+       "zh": "法術迴響",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 42,
+       "guide": true
+      },
+      {
+       "en": "Short Fuse II",
+       "zh": "易怒 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Contagion",
+      "zh": "瘟疫"
+     },
+     "n": 1754,
+     "gems": [
+      {
+       "en": "Unleash",
+       "zh": "釋放",
+       "pct": 94,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Chaotic Freeze",
+       "zh": "混沌冰凍",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Decay",
+       "zh": "衰敗",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 595,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Decaying Hex",
+       "zh": "腐朽咒術",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wolf Pack",
+      "zh": "召喚惡狼"
+     },
+     "n": 34,
+     "gems": [
+      {
+       "en": "Loyalty",
+       "zh": "忠誠",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy I",
+       "zh": "豢養狂熱 I",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Last Gasp",
+       "zh": "臨終恐息",
+       "pct": 56,
+       "guide": true
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 15,
+       "guide": true
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Arcane Surge",
+     "zh": "秘能波動"
+    },
+    {
+     "en": "Dialla's Desire",
+     "zh": "達拉的渴望"
+    }
+   ]
   },
   {
    "id": "lich_essence_drain",
@@ -1895,7 +4924,349 @@
     "清圖速度中等"
    ],
    "budget": "",
-   "warn": "Maxroll 這篇攻略仍是 0.5.5 版內容，1.0 尚未更新；1.0 的評價來自 ARPG Meta 的改版分析。"
+   "warn": "Maxroll 這篇攻略仍是 0.5.5 版內容，1.0 尚未更新；1.0 的評價來自 ARPG Meta 的改版分析。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Essence Drain",
+      "zh": "靈魂吸取"
+     },
+     "n": 1895,
+     "gems": [
+      {
+       "en": "Swift Affliction II",
+       "zh": "極速苦痛 II",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 64,
+       "guide": false
+      },
+      {
+       "en": "Chain II",
+       "zh": "連鎖 II",
+       "pct": 63,
+       "guide": false
+      },
+      {
+       "en": "Zenith II",
+       "zh": "極盛 II",
+       "pct": 55,
+       "guide": true
+      },
+      {
+       "en": "Chaos Mastery",
+       "zh": "混沌專精",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Intense Agony",
+       "zh": "劇烈苦痛",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Contagion",
+      "zh": "瘟疫"
+     },
+     "n": 1754,
+     "gems": [
+      {
+       "en": "Unleash",
+       "zh": "釋放",
+       "pct": 94,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Chaotic Freeze",
+       "zh": "混沌冰凍",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Decay",
+       "zh": "衰敗",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Chaos Bolt",
+      "zh": "混沌弩箭"
+     },
+     "n": 110,
+     "gems": [
+      {
+       "en": "Withering Touch",
+       "zh": "凋零之觸",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 58,
+       "guide": false
+      },
+      {
+       "en": "Chaos Mastery",
+       "zh": "混沌專精",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Extraction",
+       "zh": "提取",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Zenith I",
+       "zh": "極盛 I",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 20,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sigil of Power",
+      "zh": "咒符之力"
+     },
+     "n": 72,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 88,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Efficiency I",
+       "zh": "效率 I",
+       "pct": 10,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 595,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Decaying Hex",
+       "zh": "腐朽咒術",
+       "pct": 49,
+       "guide": true
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Dark Effigy",
+      "zh": "黑暗雕像"
+     },
+     "n": 1523,
+     "gems": [
+      {
+       "en": "Controlled Destruction",
+       "zh": "精準破壞",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Overabundance II",
+       "zh": "過剩 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Urgent Totems II",
+       "zh": "應急圖騰 II",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Withering Touch",
+       "zh": "凋零之觸",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Withering Presence",
+      "zh": "凋零光環"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blasphemy",
+      "zh": "瀆神"
+     },
+     "n": 2291,
+     "gems": [
+      {
+       "en": "Temporal Chains",
+       "zh": "時空鎖鏈",
+       "pct": 58,
+       "guide": false
+      },
+      {
+       "en": "Ritualistic Curse",
+       "zh": "儀式詛咒",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Slow Potency",
+       "zh": "緩速強度",
+       "pct": 21,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Temporal Chains",
+      "zh": "時空鎖鏈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ravenous Swarm",
+      "zh": "貪婪蟲群"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Escalating Poison",
+     "zh": "遞增之毒"
+    }
+   ]
   },
   {
    "id": "lich_lightning_minion",
@@ -1928,7 +5299,56 @@
    "pros": [],
    "cons": [],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Skeletal Storm Mage",
+      "zh": "骷髏風暴法師"
+     },
+     "n": 38,
+     "gems": [
+      {
+       "en": "Shock",
+       "zh": "感電",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 53,
+       "guide": false
+      },
+      {
+       "en": "Muster",
+       "zh": "召集",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Overamplification",
+       "zh": "超載增幅",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "infernalist_minion_army",
@@ -2086,7 +5506,475 @@
     "前期按鍵多"
    ],
    "budget": "低",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Raging Spirits",
+      "zh": "憤怒狂靈"
+     },
+     "n": 1486,
+     "gems": [
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks I",
+       "zh": "疾速攻擊 I",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Last Gasp",
+       "zh": "臨終恐息",
+       "pct": 18,
+       "guide": true
+      },
+      {
+       "en": "Muster",
+       "zh": "召集",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Volcano",
+      "zh": "火山"
+     },
+     "n": 39,
+     "gems": [
+      {
+       "en": "Arcane Surge",
+       "zh": "秘能波動",
+       "pct": 72,
+       "guide": false
+      },
+      {
+       "en": "Mobility",
+       "zh": "機動性",
+       "pct": 64,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 28,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Unearth",
+      "zh": "屍術矢"
+     },
+     "n": 535,
+     "gems": [
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks I",
+       "zh": "疾速攻擊 I",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration I",
+       "zh": "延長持續時間 I",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 13,
+       "guide": false
+      },
+      {
+       "en": "Minion Splash II",
+       "zh": "召喚物擴散II",
+       "pct": 10,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Skeletal Arsonist",
+      "zh": "骷髏縱火者"
+     },
+     "n": 253,
+     "gems": [
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 34,
+       "guide": true
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Muster",
+       "zh": "召集",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pain Offering",
+      "zh": "劇痛獻祭"
+     },
+     "n": 530,
+     "gems": [
+      {
+       "en": "Danse Macabre",
+       "zh": "骷髏之舞",
+       "pct": 69,
+       "guide": false
+      },
+      {
+       "en": "Sacrificial Offering",
+       "zh": "犧牲奉獻",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 48,
+       "guide": false
+      },
+      {
+       "en": "Meat Shield II",
+       "zh": "肉盾 II",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 22,
+       "guide": true
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Elemental Weakness",
+      "zh": "元素要害"
+     },
+     "n": 486,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 42,
+       "guide": true
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Ritualistic Curse",
+       "zh": "儀式詛咒",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 28,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 393,
+     "gems": [
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 36,
+       "guide": true
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 30,
+       "guide": true
+      },
+      {
+       "en": "Spell Echo",
+       "zh": "法術迴響",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Spell Cascade",
+       "zh": "秘能爆發",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Bonestorm",
+      "zh": "骸骨風暴"
+     },
+     "n": 405,
+     "gems": [
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Zenith II",
+       "zh": "極盛 II",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Entangle",
+      "zh": "纏繞"
+     },
+     "n": 324,
+     "gems": [
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 76,
+       "guide": false
+      },
+      {
+       "en": "Zenith II",
+       "zh": "極盛 II",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Accelerated Growth",
+       "zh": "飛速生長",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Physical Mastery",
+       "zh": "物理專精",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Chaos Attunement",
+       "zh": "混沌同調",
+       "pct": 21,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Thunderstorm",
+      "zh": "閃電風暴"
+     },
+     "n": 121,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 70,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 49,
+       "guide": true
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Shock",
+       "zh": "感電",
+       "pct": 13,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Infernal Legion I",
+     "zh": "煉獄軍團 I"
+    },
+    {
+     "en": "Unleash",
+     "zh": "釋放"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    }
+   ]
   },
   {
    "id": "blood_mage_bleed_bow",
@@ -2126,7 +6014,102 @@
     "沒有天梯資料驗證"
    ],
    "budget": "",
-   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。",
+   "links": [
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Essence Drain",
+      "zh": "靈魂吸取"
+     },
+     "n": 59,
+     "gems": [
+      {
+       "en": "Swift Affliction II",
+       "zh": "極速苦痛 II",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Chain II",
+       "zh": "連鎖 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Zenith II",
+       "zh": "極盛 II",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Acrimony",
+       "zh": "毒辣",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Intense Agony",
+       "zh": "劇烈苦痛",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Contagion",
+      "zh": "瘟疫"
+     },
+     "n": 54,
+     "gems": [
+      {
+       "en": "Unleash",
+       "zh": "釋放",
+       "pct": 74,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Swift Affliction II",
+       "zh": "極速苦痛 II",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Chaotic Freeze",
+       "zh": "混沌冰凍",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Acrimony",
+       "zh": "毒辣",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Decay",
+       "zh": "衰敗",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "dov_minion",
@@ -2273,7 +6256,315 @@
     "畫面很亂"
    ],
    "budget": "不需要傳奇",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Kelari's Deception",
+      "zh": "克拉里的欺瞞"
+     },
+     "n": 271,
+     "gems": [
+      {
+       "en": "Bidding II",
+       "zh": "出價 II",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Kurgal's Leash",
+       "zh": "柯戈的繩索",
+       "pct": 33,
+       "guide": true
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 25,
+       "guide": true
+      },
+      {
+       "en": "Master's Will",
+       "zh": "主人之令",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Kelari's Brutality",
+      "zh": "克拉里的殘酷"
+     },
+     "n": 274,
+     "gems": [
+      {
+       "en": "Bidding II",
+       "zh": "出價 II",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 60,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Kurgal's Leash",
+       "zh": "柯戈的繩索",
+       "pct": 32,
+       "guide": true
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 25,
+       "guide": true
+      },
+      {
+       "en": "Master's Will",
+       "zh": "主人之令",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 114,
+     "gems": [
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 56,
+       "guide": true
+      },
+      {
+       "en": "Spell Echo",
+       "zh": "法術迴響",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Short Fuse II",
+       "zh": "易怒 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Spell Cascade",
+       "zh": "秘能爆發",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Elemental Weakness",
+      "zh": "元素要害"
+     },
+     "n": 32,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Ritualistic Curse",
+       "zh": "儀式詛咒",
+       "pct": 22,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pain Offering",
+      "zh": "劇痛獻祭"
+     },
+     "n": 34,
+     "gems": [
+      {
+       "en": "Danse Macabre",
+       "zh": "骷髏之舞",
+       "pct": 79,
+       "guide": false
+      },
+      {
+       "en": "Sacrificial Offering",
+       "zh": "犧牲奉獻",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Meat Shield II",
+       "zh": "肉盾 II",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Raging Spirits",
+      "zh": "憤怒狂靈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wolf Pack",
+      "zh": "召喚惡狼"
+     },
+     "n": 74,
+     "gems": [
+      {
+       "en": "Loyalty",
+       "zh": "忠誠",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Minion Instability",
+       "zh": "復仇之靈",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Last Gasp",
+       "zh": "臨終恐息",
+       "pct": 35,
+       "guide": true
+      },
+      {
+       "en": "Infernal Legion I",
+       "zh": "煉獄軍團 I",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Romira's Requital",
+       "zh": "羅米拉的報復",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Feeding Frenzy II",
+       "zh": "豢養狂熱 II",
+       "pct": 26,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Unleash",
+     "zh": "釋放"
+    },
+    {
+     "en": "Pierce III",
+     "zh": "穿透 III"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    }
+   ]
   },
   {
    "id": "dov_plant",
@@ -2423,7 +6714,151 @@
     "兩鍵操作"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Entangle",
+      "zh": "纏繞"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Thunderstorm",
+      "zh": "閃電風暴"
+     },
+     "n": 25,
+     "gems": [
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Shock",
+       "zh": "感電",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 48,
+       "guide": true
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Shock Conduction I",
+       "zh": "感電傳導 I",
+       "pct": 20,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Thrashing Vines",
+      "zh": "藤蔓痛打"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Contagion",
+      "zh": "瘟疫"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Essence Drain",
+      "zh": "靈魂吸取"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sigil of Power",
+      "zh": "咒符之力"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blasphemy",
+      "zh": "瀆神"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Temporal Chains",
+      "zh": "時空鎖鏈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Accelerated Growth",
+     "zh": "飛速生長"
+    },
+    {
+     "en": "Living Lightning",
+     "zh": "活體閃電"
+    },
+    {
+     "en": "Considered Casting",
+     "zh": "細思施法"
+    },
+    {
+     "en": "Efficiency II",
+     "zh": "效率 II"
+    },
+    {
+     "en": "Kurgal's Leash",
+     "zh": "柯戈的繩索"
+    },
+    {
+     "en": "Uruk's Smelting",
+     "zh": "厄羅克的鍛鍊"
+    },
+    {
+     "en": "Uul-Netol's Embrace",
+     "zh": "烏爾尼多的擁抱"
+    }
+   ]
   },
   {
    "id": "stormweaver_arc",
@@ -2528,7 +6963,272 @@
     "「大法師」需要約 60 點額外精魂"
    ],
    "budget": "",
-   "warn": "Maxroll 已把這篇攻略封存，內文仍是 0.5 版，1.0 數值可能不同。"
+   "warn": "Maxroll 已把這篇攻略封存，內文仍是 0.5 版，1.0 數值可能不同。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Arc",
+      "zh": "電弧"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Orb of Storms",
+      "zh": "風暴漩渦"
+     },
+     "n": 1513,
+     "gems": [
+      {
+       "en": "Unleash",
+       "zh": "釋放",
+       "pct": 95,
+       "guide": false
+      },
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Overabundance II",
+       "zh": "過剩 II",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Lightning Mastery",
+       "zh": "閃電專精",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Mana Tempest",
+      "zh": "魔力暴風"
+     },
+     "n": 71,
+     "gems": [
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 87,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Reprieve",
+       "zh": "緩行",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Shifting Rapid Casting",
+       "zh": "變形疾速施法",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Arcane Surge",
+       "zh": "秘能波動",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Mobility",
+       "zh": "機動性",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Elemental Weakness",
+      "zh": "元素要害"
+     },
+     "n": 548,
+     "gems": [
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Expanse",
+       "zh": "廣闊區域",
+       "pct": 74,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 52,
+       "guide": true
+      },
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sigil of Power",
+      "zh": "咒符之力"
+     },
+     "n": 93,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 85,
+       "guide": true
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Living Bomb",
+      "zh": "活體炸彈"
+     },
+     "n": 73,
+     "gems": [
+      {
+       "en": "Boundless Energy II",
+       "zh": "無盡能量 II",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Abundant Remnants II",
+       "zh": "豐沛痕跡 II",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Energy Retention",
+       "zh": "能量保留",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Archmage",
+      "zh": "大法師"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Long Fuse II",
+     "zh": "長引線 II"
+    },
+    {
+     "en": "Uhtred's Augury",
+     "zh": "烏特雷的占卜術"
+    },
+    {
+     "en": "Zenith II",
+     "zh": "極盛 II"
+    },
+    {
+     "en": "Dialla's Desire",
+     "zh": "達拉的渴望"
+    }
+   ]
   },
   {
    "id": "witchhunter_permafrost",
@@ -2641,7 +7341,224 @@
     "站位不好會被圍"
    ],
    "budget": "不需要傳奇",
-   "warn": "攻略作者註明 1.0 新天賦樹仍在調整。ARPG Meta 指出 1.0 巫術護盾有硬上限，堆疊型玩法被削弱。"
+   "warn": "攻略作者註明 1.0 新天賦樹仍在調整。ARPG Meta 指出 1.0 巫術護盾有硬上限，堆疊型玩法被削弱。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Permafrost Bolts",
+      "zh": "永凍弩箭"
+     },
+     "n": 600,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 93,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Freeze",
+       "zh": "冰凍",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Ricochet II",
+       "zh": "彈射 II",
+       "pct": 35,
+       "guide": false
+      },
+      {
+       "en": "Projectile Acceleration",
+       "zh": "投射物加速",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Fragmentation Rounds",
+      "zh": "分裂彈藥"
+     },
+     "n": 577,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 89,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 76,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 29,
+       "guide": true
+      },
+      {
+       "en": "Rageforged II",
+       "zh": "盛怒鍛造 II",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Explosive Grenade",
+      "zh": "爆炸擲彈"
+     },
+     "n": 73,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 64,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area I",
+       "zh": "增幅光環 I",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Short Fuse I",
+       "zh": "易怒 I",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Adhesive Grenades II",
+       "zh": "黏性擲彈 II",
+       "pct": 18,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Freezing Mark",
+      "zh": "冰凍印記"
+     },
+     "n": 135,
+     "gems": [
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 77,
+       "guide": true
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Mark of Siphoning II",
+       "zh": "汲取印記 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Lightning Exposure",
+       "zh": "閃電曝曬",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ash",
+      "zh": "灰燼之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wind Dancer",
+      "zh": "風魔舞者"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Arjun's Medal",
+     "zh": "亞瓊的獎章"
+    },
+    {
+     "en": "Shard Scavenger",
+     "zh": "碎片清除者"
+    }
+   ]
   },
   {
    "id": "tactician_stormblast",
@@ -2790,7 +7707,359 @@
     "三位一體需要平均的元素轉換詞綴"
    ],
    "budget": "「限制之令」（4 更少）是門檻，不需要買 5 的",
-   "warn": "1.0 開服時電能彈藥傷害從 190% 降到 109%，十字弓魔力消耗也有調整。"
+   "warn": "1.0 開服時電能彈藥傷害從 190% 降到 109%，十字弓魔力消耗也有調整。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Stormblast Bolts",
+      "zh": "雷暴彈藥"
+     },
+     "n": 1184,
+     "gems": [
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 97,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 97,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shockburst Shards",
+      "zh": "震爆碎片"
+     },
+     "n": 115,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 94,
+       "guide": false
+      },
+      {
+       "en": "Fork",
+       "zh": "分裂",
+       "pct": 83,
+       "guide": true
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 11,
+       "guide": false
+      },
+      {
+       "en": "Elemental Penetration",
+       "zh": "元素穿透",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Explosive Shot",
+      "zh": "爆炸箭矢"
+     },
+     "n": 27,
+     "gems": [
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 74,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Ratha's Assault",
+       "zh": "菈妲的強襲",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Nimble Reload",
+       "zh": "靈活裝填",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Double Barrel III",
+       "zh": "雙管 III",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Thunder",
+      "zh": "閃電之捷"
+     },
+     "n": 812,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 93,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 91,
+       "guide": false
+      },
+      {
+       "en": "Deadly Herald",
+       "zh": "致命先驅",
+       "pct": 63,
+       "guide": false
+      },
+      {
+       "en": "Elemental Penetration",
+       "zh": "元素穿透",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Trinity",
+      "zh": "三相"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Infernal Cry",
+      "zh": "煉獄戰吼"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Freezing Mark",
+      "zh": "冰凍印記"
+     },
+     "n": 170,
+     "gems": [
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 81,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 71,
+       "guide": false
+      },
+      {
+       "en": "Mark of Siphoning II",
+       "zh": "汲取印記 II",
+       "pct": 30,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Permafrost Bolts",
+      "zh": "永凍弩箭"
+     },
+     "n": 1287,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 93,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 79,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 59,
+       "guide": false
+      },
+      {
+       "en": "Freeze",
+       "zh": "冰凍",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Ricochet II",
+       "zh": "彈射 II",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Elemental Penetration",
+       "zh": "元素穿透",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Fragmentation Rounds",
+      "zh": "分裂彈藥"
+     },
+     "n": 1199,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 88,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Armour Demolisher I",
+     "zh": "護甲破壞者 I"
+    },
+    {
+     "en": "Berserk",
+     "zh": "狂戰"
+    },
+    {
+     "en": "Vitality II",
+     "zh": "活力 II"
+    },
+    {
+     "en": "Precision II",
+     "zh": "精準 II"
+    },
+    {
+     "en": "Magnified Area I",
+     "zh": "增幅光環 I"
+    }
+   ]
   },
   {
    "id": "merc_grenade",
@@ -2910,7 +8179,204 @@
     "1.0 每發擲彈都會消耗一次冷卻"
    ],
    "budget": "低",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Explosive Grenade",
+      "zh": "爆炸擲彈"
+     },
+     "n": 45,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 73,
+       "guide": false
+      },
+      {
+       "en": "Short Fuse I",
+       "zh": "易怒 I",
+       "pct": 44,
+       "guide": true
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Fire Attunement",
+       "zh": "火焰同調",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 18,
+       "guide": true
+      },
+      {
+       "en": "Payload",
+       "zh": "承載",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Flash Grenade",
+      "zh": "閃光擲彈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Gas Grenade",
+      "zh": "毒氣擲彈"
+     },
+     "n": 17,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Corrosion",
+       "zh": "衰敗",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Multishot II",
+       "zh": "多重射擊 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area I",
+       "zh": "增幅光環 I",
+       "pct": 18,
+       "guide": true
+      },
+      {
+       "en": "Brittle Armour",
+       "zh": "易碎鎧甲",
+       "pct": 12,
+       "guide": false
+      },
+      {
+       "en": "Cloud Of Vipers",
+       "zh": "毒蛇之霧",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Cluster Grenade",
+      "zh": "集束擲彈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Mortar Cannon",
+      "zh": "迫擊砲"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Thunder",
+      "zh": "閃電之捷"
+     },
+     "n": 812,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 93,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 91,
+       "guide": false
+      },
+      {
+       "en": "Deadly Herald",
+       "zh": "致命先驅",
+       "pct": 63,
+       "guide": false
+      },
+      {
+       "en": "Elemental Penetration",
+       "zh": "元素穿透",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ash",
+      "zh": "灰燼之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pounce",
+      "zh": "猛撲"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Concentrated Area",
+     "zh": "集中範圍"
+    },
+    {
+     "en": "Life Leech III",
+     "zh": "生命偷取 III"
+    },
+    {
+     "en": "Multishot I",
+     "zh": "多重射擊 I"
+    },
+    {
+     "en": "Clarity II",
+     "zh": "清晰 II"
+    }
+   ]
   },
   {
    "id": "gemling_perfect_strike",
@@ -2948,7 +8414,19 @@
     "沒有完整攻略"
    ],
    "budget": "",
-   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Perfect Strike",
+      "zh": "完美打擊"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "ma_whirling_assault",
@@ -3027,7 +8505,7 @@
    "uniques": [
     {
      "en": "Ailith's Chimes",
-     "zh": "艾莉絲的管鐘"
+     "zh": "艾里絲的管鐘"
     }
    ],
    "notables": [],
@@ -3063,7 +8541,319 @@
     "切換魔符時「充能長杖」有已知錯誤"
    ],
    "budget": "細杖初期 5–10 崇高石，之後 10–50 崇高石或 1–2 神聖石",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Whirling Assault",
+      "zh": "迴旋擊"
+     },
+     "n": 255,
+     "gems": [
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 35,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ash",
+      "zh": "灰燼之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Charged Staff",
+      "zh": "充能長杖"
+     },
+     "n": 121,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Culling Strike II",
+       "zh": "撲殺 II",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Blazing Critical",
+       "zh": "燃焰暴擊",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Tempest Bell",
+      "zh": "風暴之鐘"
+     },
+     "n": 245,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Durability I",
+       "zh": "耐久 I",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 20,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 19,
+     "gems": [
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 95,
+       "guide": false
+      },
+      {
+       "en": "Cold Mastery",
+       "zh": "冰冷專精",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Freezing Mark",
+      "zh": "冰凍印記"
+     },
+     "n": 27,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 85,
+       "guide": false
+      },
+      {
+       "en": "Charged Mark",
+       "zh": "蓄電印記",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Eternal Mark",
+       "zh": "永恆印記",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Mark of Siphoning II",
+       "zh": "汲取印記 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Efficiency I",
+       "zh": "效率 I",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Elemental Weakness",
+      "zh": "元素要害"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Storm Wave",
+      "zh": "風暴浪湧"
+     },
+     "n": 253,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Rage II",
+       "zh": "盛怒 II",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Upheaval",
+       "zh": "動盪",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Shock",
+       "zh": "感電",
+       "pct": 25,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Armour Break III",
+     "zh": "護甲破壞 III"
+    },
+    {
+     "en": "Armour Explosion",
+     "zh": "護甲爆破"
+    },
+    {
+     "en": "Atalui's Bloodletting",
+     "zh": "阿特路伊的出血"
+    },
+    {
+     "en": "Garukhan's Resolve",
+     "zh": "卡洛翰的決心"
+    },
+    {
+     "en": "Rakiata's Flow",
+     "zh": "萊基亞塔的流動"
+    }
+   ]
   },
   {
    "id": "ma_falling_thunder",
@@ -3150,7 +8940,7 @@
    "uniques": [
     {
      "en": "Ailith's Chimes",
-     "zh": "艾莉絲的管鐘"
+     "zh": "艾里絲的管鐘"
     },
     {
      "en": "Prism of Belief",
@@ -3198,7 +8988,301 @@
     "要累積連擊"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Falling Thunder",
+      "zh": "崩雷鳴"
+     },
+     "n": 206,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 78,
+       "guide": true
+      },
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Nova Projectiles",
+       "zh": "新星投射物",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Ricochet II",
+       "zh": "彈射 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Fist of War II",
+       "zh": "拳霸 II",
+       "pct": 19,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Killing Palm",
+      "zh": "摧命之掌"
+     },
+     "n": 138,
+     "gems": [
+      {
+       "en": "Blazing Critical",
+       "zh": "燃焰暴擊",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Charge Profusion I",
+       "zh": "充能滿盈 I",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Thrill of the Kill I",
+       "zh": "殺戮渴望 I",
+       "pct": 46,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wind Blast",
+      "zh": "破風爆裂"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Thunder",
+      "zh": "閃電之捷"
+     },
+     "n": 355,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 91,
+       "guide": true
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 59,
+       "guide": false
+      },
+      {
+       "en": "Longshot II",
+       "zh": "遠程射擊 II",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Tempest Bell",
+      "zh": "風暴之鐘"
+     },
+     "n": 245,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Durability I",
+       "zh": "耐久 I",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 20,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Charged Staff",
+      "zh": "充能長杖"
+     },
+     "n": 121,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 31,
+       "guide": true
+      },
+      {
+       "en": "Culling Strike II",
+       "zh": "撲殺 II",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Blazing Critical",
+       "zh": "燃焰暴擊",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Whirling Assault",
+      "zh": "迴旋擊"
+     },
+     "n": 255,
+     "gems": [
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 46,
+       "guide": true
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 35,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Culmination II",
+     "zh": "頂點 II"
+    },
+    {
+     "en": "Rage I",
+     "zh": "盛怒 I"
+    },
+    {
+     "en": "Blindside",
+     "zh": "偷襲"
+    },
+    {
+     "en": "Pinpoint Critical",
+     "zh": "精確暴擊"
+    },
+    {
+     "en": "Garukhan's Resolve",
+     "zh": "卡洛翰的決心"
+    }
+   ]
   },
   {
    "id": "ma_storm_wave",
@@ -3324,7 +9408,238 @@
     "切換武器時「充能長杖」有已知錯誤"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shattering Palm",
+      "zh": "粉碎之掌"
+     },
+     "n": 83,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 58,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 45,
+       "guide": true
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 36,
+       "guide": true
+      },
+      {
+       "en": "Freeze",
+       "zh": "冰凍",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 17,
+       "guide": true
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Storm Wave",
+      "zh": "風暴浪湧"
+     },
+     "n": 253,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Rage II",
+       "zh": "盛怒 II",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Upheaval",
+       "zh": "動盪",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Shock",
+       "zh": "感電",
+       "pct": 25,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Tempest Bell",
+      "zh": "風暴之鐘"
+     },
+     "n": 245,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 41,
+       "guide": true
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 38,
+       "guide": true
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Durability I",
+       "zh": "耐久 I",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 20,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Charged Staff",
+      "zh": "充能長杖"
+     },
+     "n": 121,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 84,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Culling Strike II",
+       "zh": "撲殺 II",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Blazing Critical",
+       "zh": "燃焰暴擊",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Whirling Slash",
+      "zh": "迴旋斬"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Twister",
+      "zh": "旋風"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Kaom's Madness",
+     "zh": "岡姆的癲狂"
+    },
+    {
+     "en": "Vorana's Siege",
+     "zh": "沃拉娜的圍攻"
+    },
+    {
+     "en": "Garukhan's Resolve",
+     "zh": "卡洛翰的決心"
+    },
+    {
+     "en": "Precision II",
+     "zh": "精準 II"
+    }
+   ]
   },
   {
    "id": "acolyte_minion_army",
@@ -3463,7 +9778,181 @@
     "中期前偏脆"
    ],
    "budget": "第 5 章洗點約 7 萬金幣",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Raging Spirits",
+      "zh": "憤怒狂靈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Bind Spectre",
+      "zh": "束縛幽魂"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Explosive Grenade",
+      "zh": "爆炸擲彈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pain Offering",
+      "zh": "劇痛獻祭"
+     },
+     "n": 16,
+     "gems": [
+      {
+       "en": "Danse Macabre",
+       "zh": "骷髏之舞",
+       "pct": 69,
+       "guide": false
+      },
+      {
+       "en": "Meat Shield II",
+       "zh": "肉盾 II",
+       "pct": 63,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Sacrificial Offering",
+       "zh": "犧牲奉獻",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Elemental Army",
+       "zh": "元素軍隊",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 1211,
+     "gems": [
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 53,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area I",
+       "zh": "增幅光環 I",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Chaos Mastery",
+       "zh": "混沌專精",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wolf Pack",
+      "zh": "召喚惡狼"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "War Banner",
+      "zh": "戰爭之旗"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Minion Mastery",
+     "zh": "召喚物專精"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Arcane Surge",
+     "zh": "秘能波動"
+    }
+   ]
   },
   {
    "id": "acolyte_poisonburst",
@@ -3584,7 +10073,227 @@
     "部分強度來自可能被修正的機制"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Poisonburst Arrow",
+      "zh": "毒爆箭矢"
+     },
+     "n": 663,
+     "gems": [
+      {
+       "en": "Bursting Plague",
+       "zh": "爆裂瘟疫",
+       "pct": 90,
+       "guide": true
+      },
+      {
+       "en": "Escalating Poison",
+       "zh": "遞增之毒",
+       "pct": 89,
+       "guide": false
+      },
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 81,
+       "guide": false
+      },
+      {
+       "en": "Fork",
+       "zh": "分裂",
+       "pct": 58,
+       "guide": true
+      },
+      {
+       "en": "Swift Affliction II",
+       "zh": "極速苦痛 II",
+       "pct": 39,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Toxic Growth",
+      "zh": "毒素植栽"
+     },
+     "n": 734,
+     "gems": [
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 96,
+       "guide": true
+      },
+      {
+       "en": "Escalating Poison",
+       "zh": "遞增之毒",
+       "pct": 89,
+       "guide": false
+      },
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Long Fuse II",
+       "zh": "長引線 II",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Arakaali's Lust",
+       "zh": "艾爾卡莉之慾",
+       "pct": 21,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Plague",
+      "zh": "瘟疫之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Plague Bearer",
+      "zh": "病疫之難"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Gas Arrow",
+      "zh": "毒氣箭矢"
+     },
+     "n": 635,
+     "gems": [
+      {
+       "en": "Encroaching Ground",
+       "zh": "進逼地面",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 64,
+       "guide": false
+      },
+      {
+       "en": "Persistent Ground II",
+       "zh": "持續地面 II",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 29,
+       "guide": true
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Bursting Plague",
+       "zh": "爆裂瘟疫",
+       "pct": 13,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 1211,
+     "gems": [
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 53,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 41,
+       "guide": true
+      },
+      {
+       "en": "Magnified Area I",
+       "zh": "增幅光環 I",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Chaos Mastery",
+       "zh": "混沌專精",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ghost Dance",
+      "zh": "鬼魂之舞"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blasphemy",
+      "zh": "瀆神"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Deliberation",
+     "zh": "審慎"
+    },
+    {
+     "en": "Poison III",
+     "zh": "中毒 III"
+    }
+   ]
   },
   {
    "id": "acolyte_lightning_minion",
@@ -3617,7 +10326,19 @@
    "pros": [],
    "cons": [],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Skeletal Storm Mage",
+      "zh": "骷髏風暴法師"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "shaman_minion_army",
@@ -3757,7 +10478,227 @@
     "前期畫面亂"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Raging Spirits",
+      "zh": "憤怒狂靈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Volcano",
+      "zh": "火山"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Unearth",
+      "zh": "屍術矢"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pain Offering",
+      "zh": "劇痛獻祭"
+     },
+     "n": 33,
+     "gems": [
+      {
+       "en": "Danse Macabre",
+       "zh": "骷髏之舞",
+       "pct": 82,
+       "guide": false
+      },
+      {
+       "en": "Sacrificial Offering",
+       "zh": "犧牲奉獻",
+       "pct": 64,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Meat Shield II",
+       "zh": "肉盾 II",
+       "pct": 48,
+       "guide": false
+      },
+      {
+       "en": "Elemental Army",
+       "zh": "元素軍隊",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Elemental Weakness",
+      "zh": "元素要害"
+     },
+     "n": 27,
+     "gems": [
+      {
+       "en": "Heightened Curse",
+       "zh": "增強詛咒",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Cursed Ground",
+       "zh": "詛咒地面",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 41,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Focused Curse",
+       "zh": "專注詛咒",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Expanse",
+       "zh": "廣闊區域",
+       "pct": 19,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 26,
+     "gems": [
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 38,
+       "guide": true
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Spell Cascade",
+       "zh": "秘能爆發",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Spell Echo",
+       "zh": "法術迴響",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Despair",
+      "zh": "絕望"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Convalescence",
+      "zh": "恢復期"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Wolf Pack",
+      "zh": "召喚惡狼"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Minion Splash II",
+     "zh": "召喚物擴散II"
+    },
+    {
+     "en": "Last Gasp",
+     "zh": "臨終恐息"
+    },
+    {
+     "en": "Rapid Attacks II",
+     "zh": "疾速攻擊 II"
+    },
+    {
+     "en": "Tecrod's Revenge",
+     "zh": "特克羅德的復仇"
+    },
+    {
+     "en": "Fire Attunement",
+     "zh": "火焰同調"
+    },
+    {
+     "en": "Unleash",
+     "zh": "釋放"
+    }
+   ]
   },
   {
    "id": "shaman_walking_calamity",
@@ -3870,7 +10811,297 @@
     "魔力問題"
    ],
    "budget": "高",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Walking Calamity",
+      "zh": "行走災厄"
+     },
+     "n": 182,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 96,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 95,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 80,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 41,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Ferocious Roar",
+      "zh": "兇猛怒吼"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Rampage",
+      "zh": "暴怒"
+     },
+     "n": 227,
+     "gems": [
+      {
+       "en": "Momentum",
+       "zh": "氣勢",
+       "pct": 96,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 76,
+       "guide": false
+      },
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Stomping Ground",
+       "zh": "重踏地面",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Furious Slam",
+      "zh": "狂暴重擊"
+     },
+     "n": 218,
+     "gems": [
+      {
+       "en": "Fist of War II",
+       "zh": "拳霸 II",
+       "pct": 81,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 59,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Aftershock II",
+       "zh": "餘震 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 22,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Molten Crash",
+      "zh": "熔岩破滅"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Maul",
+      "zh": "爪擊"
+     },
+     "n": 206,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 70,
+       "guide": false
+      },
+      {
+       "en": "Cold Attunement",
+       "zh": "冰冷同調",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 44,
+       "guide": false
+      },
+      {
+       "en": "Mana Leech",
+       "zh": "魔力偷取",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Close Combat I",
+       "zh": "近身戰 I",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Shockwave Totem",
+      "zh": "震波圖騰"
+     },
+     "n": 138,
+     "gems": [
+      {
+       "en": "Font of Blood",
+       "zh": "鮮血器皿",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Urgent Totems I",
+       "zh": "應急圖騰 I",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 26,
+     "gems": [
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Spell Cascade",
+       "zh": "秘能爆發",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Spell Echo",
+       "zh": "法術迴響",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pounce",
+      "zh": "猛撲"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Mark of Siphoning II",
+     "zh": "汲取印記 II"
+    }
+   ]
   },
   {
    "id": "druid_wolf",
@@ -3903,7 +11134,9 @@
     "後期魔力消耗高"
    ],
    "budget": "",
-   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。"
+   "warn": "這是開服前依改版內容推測的方向，不是實測過的 BD。",
+   "links": [],
+   "guideOnly": []
   },
   {
    "id": "oracle_lunar_assault",
@@ -4056,7 +11289,379 @@
     "防禦偏低"
    ],
    "budget": "",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Lunar Assault",
+      "zh": "月光突襲"
+     },
+     "n": 53,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Freeze",
+       "zh": "冰凍",
+       "pct": 53,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite II",
+       "zh": "霜咬 II",
+       "pct": 47,
+       "guide": true
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Bhatair's Vengeance",
+       "zh": "瓦特爾的復仇",
+       "pct": 23,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shred",
+      "zh": "裂碎"
+     },
+     "n": 63,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 79,
+       "guide": false
+      },
+      {
+       "en": "Crescendo II",
+       "zh": "逐漸增強 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 14,
+       "guide": true
+      },
+      {
+       "en": "Blazing Critical",
+       "zh": "燃焰暴擊",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Lunar Blessing",
+      "zh": "月光賜福"
+     },
+     "n": 45,
+     "gems": [
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 91,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 76,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 24,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Pounce",
+      "zh": "猛撲"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Savage Fury",
+      "zh": "殘猛狂怒"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Arctic Howl",
+      "zh": "極地狂嚎"
+     },
+     "n": 16,
+     "gems": [
+      {
+       "en": "Deep Freeze",
+       "zh": "深度冰凍",
+       "pct": 63,
+       "guide": false
+      },
+      {
+       "en": "Cold Exposure",
+       "zh": "冰冷曝曬",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Ice Bite I",
+       "zh": "霜咬 I",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 25,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Cross Slash",
+      "zh": "縱橫劈斬"
+     },
+     "n": 112,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 80,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 49,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 29,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Rend",
+      "zh": "撕扯"
+     },
+     "n": 84,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Close Combat I",
+       "zh": "近身戰 I",
+       "pct": 32,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 13,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 11,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Frost Bomb",
+      "zh": "寒霜爆"
+     },
+     "n": 28,
+     "gems": [
+      {
+       "en": "Overabundance I",
+       "zh": "過剩 I",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Potent Exposure",
+       "zh": "強力曝曬",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Spell Echo",
+       "zh": "法術迴響",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Spell Cascade",
+       "zh": "秘能爆發",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ice",
+      "zh": "冰霜之捷"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Berserk",
+      "zh": "狂戰"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Culmination II",
+     "zh": "頂點 II"
+    },
+    {
+     "en": "Armour Break III",
+     "zh": "護甲破壞 III"
+    },
+    {
+     "en": "Cannibalism II",
+     "zh": "食人 II"
+    },
+    {
+     "en": "Vitality II",
+     "zh": "活力 II"
+    }
+   ]
   },
   {
    "id": "oracle_entangle",
@@ -4177,7 +11782,197 @@
     "頂級首領需要投資"
    ],
    "budget": "低",
-   "warn": "Maxroll 已把這篇攻略封存，內文是 0.5.5 版；1.0 昇華排名中天啟先知仍為 A。"
+   "warn": "Maxroll 已把這篇攻略封存，內文是 0.5.5 版；1.0 昇華排名中天啟先知仍為 A。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Entangle",
+      "zh": "纏繞"
+     },
+     "n": 419,
+     "gems": [
+      {
+       "en": "Accelerated Growth",
+       "zh": "飛速生長",
+       "pct": 80,
+       "guide": true
+      },
+      {
+       "en": "Zenith II",
+       "zh": "極盛 II",
+       "pct": 78,
+       "guide": true
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Physical Mastery",
+       "zh": "物理專精",
+       "pct": 26,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Thunderstorm",
+      "zh": "閃電風暴"
+     },
+     "n": 284,
+     "gems": [
+      {
+       "en": "Shock",
+       "zh": "感電",
+       "pct": 57,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 31,
+       "guide": true
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Boundless Energy II",
+       "zh": "無盡能量 II",
+       "pct": 27,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 19,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Thrashing Vines",
+      "zh": "藤蔓痛打"
+     },
+     "n": 397,
+     "gems": [
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 86,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Accelerated Growth",
+       "zh": "飛速生長",
+       "pct": 51,
+       "guide": true
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 31,
+       "guide": false
+      },
+      {
+       "en": "Considered Casting",
+       "zh": "細思施法",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Zenith II",
+       "zh": "極盛 II",
+       "pct": 20,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Volcano",
+      "zh": "火山"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Temporal Chains",
+      "zh": "時空鎖鏈"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Archmage",
+      "zh": "大法師"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Living Lightning",
+      "zh": "活體閃電"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Supercritical",
+     "zh": "超暴擊"
+    },
+    {
+     "en": "Uruk's Smelting",
+     "zh": "厄羅克的鍛鍊"
+    },
+    {
+     "en": "Uul-Netol's Embrace",
+     "zh": "烏爾尼多的擁抱"
+    }
+   ]
   },
   {
    "id": "shadow_dagger",
@@ -4283,7 +12078,290 @@
    ],
    "cons": [],
    "budget": "不需要傳奇",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Shroud",
+      "zh": "暗影斗篷"
+     },
+     "n": 2444,
+     "gems": [
+      {
+       "en": "Conceal",
+       "zh": "隱藏",
+       "pct": 98,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Volatile Shades",
+       "zh": "幽影爆炸",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Second Wind I",
+       "zh": "恢復 I",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Beguiling Shades",
+       "zh": "迷惑幽影",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Viper Strike",
+      "zh": "毒蛇打擊"
+     },
+     "n": 2291,
+     "gems": [
+      {
+       "en": "Escalating Poison",
+       "zh": "遞增之毒",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Deadly Poison II",
+       "zh": "致命毒藥 II",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Swift Affliction II",
+       "zh": "極速苦痛 II",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Excision",
+       "zh": "割除",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Bursting Plague",
+       "zh": "爆裂瘟疫",
+       "pct": 25,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Blade of Night",
+      "zh": "夜刃"
+     },
+     "n": 2829,
+     "gems": [
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 50,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 38,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Vampirism",
+       "zh": "吸血主義",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 22,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Eclipse",
+      "zh": "日蝕"
+     },
+     "n": 391,
+     "gems": [
+      {
+       "en": "Glorious Carnage",
+       "zh": "榮耀屠戮",
+       "pct": 90,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 66,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 54,
+       "guide": false
+      },
+      {
+       "en": "Reprieve",
+       "zh": "緩行",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Mobility",
+       "zh": "機動性",
+       "pct": 16,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Cluster Trap",
+      "zh": "集束陷阱"
+     },
+     "n": 155,
+     "gems": [
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 81,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 74,
+       "guide": false
+      },
+      {
+       "en": "Rearm II",
+       "zh": "重新佈署 II",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Heavy Projectiles II",
+       "zh": "沉重投射物 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Multitrap",
+       "zh": "多重陷阱",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ghost Dance",
+      "zh": "鬼魂之舞"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Ethereal Knives",
+      "zh": "虛空匕首"
+     },
+     "n": 2223,
+     "gems": [
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 80,
+       "guide": false
+      },
+      {
+       "en": "Deliberation",
+       "zh": "審慎",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Retreat II",
+       "zh": "撤退 II",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Ricochet II",
+       "zh": "彈射 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Ancestral Call I",
+     "zh": "先祖怒嚎 I"
+    },
+    {
+     "en": "Brutality I",
+     "zh": "野性殘暴 I"
+    },
+    {
+     "en": "Rage I",
+     "zh": "盛怒 I"
+    }
+   ]
   },
   {
    "id": "infiltrator_trap",
@@ -4321,7 +12399,56 @@
     "沒有公開資料"
    ],
    "budget": "",
-   "warn": "這是開服前的預覽文章，昇華技能數值尚未確認。"
+   "warn": "這是開服前的預覽文章，昇華技能數值尚未確認。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Cluster Trap",
+      "zh": "集束陷阱"
+     },
+     "n": 4960,
+     "gems": [
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 91,
+       "guide": false
+      },
+      {
+       "en": "Concentrated Area",
+       "zh": "集中範圍",
+       "pct": 83,
+       "guide": false
+      },
+      {
+       "en": "Rearm II",
+       "zh": "重新佈署 II",
+       "pct": 73,
+       "guide": false
+      },
+      {
+       "en": "Heft",
+       "zh": "分量",
+       "pct": 62,
+       "guide": false
+      },
+      {
+       "en": "Close Combat II",
+       "zh": "近身戰 II",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 10,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "maa_charged_slash",
@@ -4457,7 +12584,342 @@
     "開服前寫的攻略，部分數值未實測"
    ],
    "budget": "零預算開荒；武器是最主要的花費",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Charged Slash",
+      "zh": "充能斬"
+     },
+     "n": 5558,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 92,
+       "guide": true
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 75,
+       "guide": true
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 37,
+       "guide": true
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 26,
+       "guide": true
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Worldcutter",
+      "zh": "滅世天切"
+     },
+     "n": 1395,
+     "gems": [
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 61,
+       "guide": true
+      },
+      {
+       "en": "Ancestral Call I",
+       "zh": "先祖怒嚎 I",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Burgeon I",
+       "zh": "萌發 I",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Chaos Attunement",
+       "zh": "混沌同調",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 25,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Bloodied Blade",
+      "zh": "浴血之刃"
+     },
+     "n": 4632,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 60,
+       "guide": true
+      },
+      {
+       "en": "Defensive Stance",
+       "zh": "防禦姿態",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 25,
+       "guide": true
+      },
+      {
+       "en": "Open Wound",
+       "zh": "開放性傷口",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Cleaving Stance",
+       "zh": "斬切姿態",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 14,
+       "guide": true
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sand Scour",
+      "zh": "沙塵斬"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Intimidate",
+      "zh": "威嚇"
+     },
+     "n": 923,
+     "gems": [
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Infernal Empowerment",
+       "zh": "煉獄強化",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Corrupting Cry II",
+       "zh": "汙染戰吼 II",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Echoing Strikes",
+      "zh": "迴響打擊"
+     },
+     "n": 287,
+     "gems": [
+      {
+       "en": "Heightened Charges",
+       "zh": "能量球增強",
+       "pct": 88,
+       "guide": false
+      },
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blood Rage",
+      "zh": "鮮血狂怒"
+     },
+     "n": 172,
+     "gems": [
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 69,
+       "guide": false
+      },
+      {
+       "en": "Charge Profusion I",
+       "zh": "充能滿盈 I",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Lunar Bombardment",
+       "zh": "月影轟擊",
+       "pct": 42,
+       "guide": false
+      },
+      {
+       "en": "Efficiency II",
+       "zh": "效率 II",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Second Wind III",
+       "zh": "恢復 III",
+       "pct": 15,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Thunder",
+      "zh": "閃電之捷"
+     },
+     "n": 226,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 85,
+       "guide": true
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 60,
+       "guide": true
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Overwhelming Presence",
+      "zh": "壓倒性的存在"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Time of Need",
+      "zh": "緊急時刻"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Thrill of the Kill II",
+     "zh": "殺戮渴望II"
+    },
+    {
+     "en": "Life Leech II",
+     "zh": "生命偷取 II"
+    },
+    {
+     "en": "Stun II",
+     "zh": "暈眩 II"
+    }
+   ]
   },
   {
    "id": "maa_cyclone",
@@ -4612,7 +13074,420 @@
     "這是劇情練等攻略，沒有後期內容"
    ],
    "budget": "零預算；前期傳奇都很便宜",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Cyclone",
+      "zh": "旋風斬"
+     },
+     "n": 5459,
+     "gems": [
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 60,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Close Combat I",
+       "zh": "近身戰 I",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Momentum",
+       "zh": "氣勢",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Mobility",
+       "zh": "機動性",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Worldcutter",
+      "zh": "滅世天切"
+     },
+     "n": 1395,
+     "gems": [
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call I",
+       "zh": "先祖怒嚎 I",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Burgeon I",
+       "zh": "萌發 I",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Chaos Attunement",
+       "zh": "混沌同調",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 25,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Bloodied Blade",
+      "zh": "浴血之刃"
+     },
+     "n": 4632,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 60,
+       "guide": false
+      },
+      {
+       "en": "Defensive Stance",
+       "zh": "防禦姿態",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Open Wound",
+       "zh": "開放性傷口",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Cleaving Stance",
+       "zh": "斬切姿態",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Charged Slash",
+      "zh": "充能斬"
+     },
+     "n": 5558,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 92,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Earthrend",
+      "zh": "裂地斬"
+     },
+     "n": 436,
+     "gems": [
+      {
+       "en": "Upheaval",
+       "zh": "動盪",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Galvanising Blades II",
+       "zh": "雷導利刃 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Seismic Upheaval",
+       "zh": "地層動盪",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blade Plunge",
+      "zh": "裂地刃落"
+     },
+     "n": 85,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Pure Brutality",
+       "zh": "純粹殘暴",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Eroding Sands",
+       "zh": "腐蝕沙塵",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blade Conduit",
+      "zh": "雷刃聚導"
+     },
+     "n": 1039,
+     "gems": [
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Encroaching Ground",
+       "zh": "進逼地面",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Amplification",
+       "zh": "放大增幅",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Persistent Ground II",
+       "zh": "持續地面 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 22,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Echoing Strikes",
+      "zh": "迴響打擊"
+     },
+     "n": 287,
+     "gems": [
+      {
+       "en": "Heightened Charges",
+       "zh": "能量球增強",
+       "pct": 88,
+       "guide": false
+      },
+      {
+       "en": "Perpetual Charge",
+       "zh": "永恆充能",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 45,
+       "guide": false
+      },
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Rapid Casting II",
+       "zh": "疾速施法 II",
+       "pct": 23,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sand Scour",
+      "zh": "沙塵斬"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Intimidate",
+      "zh": "威嚇"
+     },
+     "n": 923,
+     "gems": [
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 78,
+       "guide": false
+      },
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 51,
+       "guide": false
+      },
+      {
+       "en": "Echoing Cry",
+       "zh": "迴響戰吼",
+       "pct": 28,
+       "guide": false
+      },
+      {
+       "en": "Infernal Empowerment",
+       "zh": "煉獄強化",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Corrupting Cry II",
+       "zh": "汙染戰吼 II",
+       "pct": 11,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Brutality I",
+     "zh": "野性殘暴 I"
+    }
+   ]
   },
   {
    "id": "maa_blade_plunge",
@@ -4687,7 +13562,292 @@
     "攻略還在更新，第五、六章與輔助寶石尚未完成"
    ],
    "budget": "零預算",
-   "warn": ""
+   "warn": "",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Charged Slash",
+      "zh": "充能斬"
+     },
+     "n": 5558,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 92,
+       "guide": false
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 75,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Blade Plunge",
+      "zh": "裂地刃落"
+     },
+     "n": 85,
+     "gems": [
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 55,
+       "guide": false
+      },
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Pure Brutality",
+       "zh": "純粹殘暴",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Eroding Sands",
+       "zh": "腐蝕沙塵",
+       "pct": 15,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Bloodied Blade",
+      "zh": "浴血之刃"
+     },
+     "n": 4632,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 60,
+       "guide": false
+      },
+      {
+       "en": "Defensive Stance",
+       "zh": "防禦姿態",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Open Wound",
+       "zh": "開放性傷口",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Cleaving Stance",
+       "zh": "斬切姿態",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sand Scour",
+      "zh": "沙塵斬"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Earthrend",
+      "zh": "裂地斬"
+     },
+     "n": 436,
+     "gems": [
+      {
+       "en": "Upheaval",
+       "zh": "動盪",
+       "pct": 68,
+       "guide": false
+      },
+      {
+       "en": "Galvanising Blades II",
+       "zh": "雷導利刃 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Seismic Upheaval",
+       "zh": "地層動盪",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Blade Conduit",
+      "zh": "雷刃聚導"
+     },
+     "n": 1039,
+     "gems": [
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Encroaching Ground",
+       "zh": "進逼地面",
+       "pct": 43,
+       "guide": false
+      },
+      {
+       "en": "Amplification",
+       "zh": "放大增幅",
+       "pct": 29,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Persistent Ground II",
+       "zh": "持續地面 II",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 22,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Worldcutter",
+      "zh": "滅世天切"
+     },
+     "n": 1395,
+     "gems": [
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 61,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call I",
+       "zh": "先祖怒嚎 I",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Burgeon I",
+       "zh": "萌發 I",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Chaos Attunement",
+       "zh": "混沌同調",
+       "pct": 30,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 25,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Herald of Ash",
+      "zh": "灰燼之捷"
+     },
+     "n": 0,
+     "gems": []
+    }
+   ],
+   "guideOnly": []
   },
   {
    "id": "knight_charged_slash",
@@ -4799,7 +13959,363 @@
     "按鍵較多"
    ],
    "budget": "零預算開荒；武器是最主要的花費",
-   "warn": "這份攻略是職業介紹，沒有寫完整的輔助寶石；輔助寶石取自 poe.ninja 天梯斷罪驍騎最常用的組合。"
+   "warn": "這份攻略是職業介紹，沒有寫完整的輔助寶石；輔助寶石取自 poe.ninja 天梯斷罪驍騎最常用的組合。",
+   "links": [
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Charged Slash",
+      "zh": "充能斬"
+     },
+     "n": 2843,
+     "gems": [
+      {
+       "en": "Elemental Armament II",
+       "zh": "元素武裝 II",
+       "pct": 93,
+       "guide": true
+      },
+      {
+       "en": "Lightning Attunement",
+       "zh": "閃電同調",
+       "pct": 65,
+       "guide": true
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Elemental Focus",
+       "zh": "元素專注",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Innervate",
+       "zh": "亢奮",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "main",
+     "skill": {
+      "en": "Cyclone",
+      "zh": "旋風斬"
+     },
+     "n": 1677,
+     "gems": [
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 65,
+       "guide": false
+      },
+      {
+       "en": "Momentum",
+       "zh": "氣勢",
+       "pct": 63,
+       "guide": false
+      },
+      {
+       "en": "Close Combat I",
+       "zh": "近身戰 I",
+       "pct": 36,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call II",
+       "zh": "先祖怒嚎 II",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 17,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Summon Squire",
+      "zh": "召喚侍從"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "War Banner",
+      "zh": "戰爭之旗"
+     },
+     "n": 0,
+     "gems": []
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Bloodied Blade",
+      "zh": "浴血之刃"
+     },
+     "n": 1970,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 67,
+       "guide": false
+      },
+      {
+       "en": "Defensive Stance",
+       "zh": "防禦姿態",
+       "pct": 39,
+       "guide": false
+      },
+      {
+       "en": "Rage III",
+       "zh": "盛怒 III",
+       "pct": 34,
+       "guide": false
+      },
+      {
+       "en": "Charge Inhibitor",
+       "zh": "能量抑制",
+       "pct": 23,
+       "guide": false
+      },
+      {
+       "en": "Vampirism",
+       "zh": "吸血主義",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Cleaving Stance",
+       "zh": "斬切姿態",
+       "pct": 14,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Sand Scour",
+      "zh": "沙塵斬"
+     },
+     "n": 193,
+     "gems": [
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 40,
+       "guide": false
+      },
+      {
+       "en": "Defensive Stance",
+       "zh": "防禦姿態",
+       "pct": 25,
+       "guide": false
+      },
+      {
+       "en": "Cleaving Stance",
+       "zh": "斬切姿態",
+       "pct": 21,
+       "guide": false
+      },
+      {
+       "en": "Stun II",
+       "zh": "暈眩 II",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 18,
+       "guide": false
+      },
+      {
+       "en": "Impact Shockwave",
+       "zh": "衝擊震波",
+       "pct": 17,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Intimidate",
+      "zh": "威嚇"
+     },
+     "n": 138,
+     "gems": [
+      {
+       "en": "Tireless",
+       "zh": "孜孜不倦",
+       "pct": 72,
+       "guide": false
+      },
+      {
+       "en": "Infernal Empowerment",
+       "zh": "煉獄強化",
+       "pct": 46,
+       "guide": false
+      },
+      {
+       "en": "Raging Cry",
+       "zh": "憤怒戰吼",
+       "pct": 37,
+       "guide": false
+      },
+      {
+       "en": "Cooldown Recovery II",
+       "zh": "冷卻時間恢復 II",
+       "pct": 26,
+       "guide": false
+      },
+      {
+       "en": "Magnified Area II",
+       "zh": "增幅光環 II",
+       "pct": 16,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 13,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Earthrend",
+      "zh": "裂地斬"
+     },
+     "n": 84,
+     "gems": [
+      {
+       "en": "Galvanising Blades II",
+       "zh": "雷導利刃 II",
+       "pct": 70,
+       "guide": false
+      },
+      {
+       "en": "Upheaval",
+       "zh": "動盪",
+       "pct": 56,
+       "guide": false
+      },
+      {
+       "en": "Rapid Attacks II",
+       "zh": "疾速攻擊 II",
+       "pct": 33,
+       "guide": false
+      },
+      {
+       "en": "Seismic Upheaval",
+       "zh": "地層動盪",
+       "pct": 20,
+       "guide": false
+      },
+      {
+       "en": "Prolonged Duration II",
+       "zh": "延長持續時間 II",
+       "pct": 14,
+       "guide": false
+      },
+      {
+       "en": "Living Lightning II",
+       "zh": "活體閃電 II",
+       "pct": 10,
+       "guide": false
+      }
+     ]
+    },
+    {
+     "kind": "other",
+     "skill": {
+      "en": "Worldcutter",
+      "zh": "滅世天切"
+     },
+     "n": 91,
+     "gems": [
+      {
+       "en": "Burgeon II",
+       "zh": "萌發 II",
+       "pct": 52,
+       "guide": false
+      },
+      {
+       "en": "Brutality II",
+       "zh": "野性殘暴 II",
+       "pct": 47,
+       "guide": false
+      },
+      {
+       "en": "Heavy Swing",
+       "zh": "沉重揮擊",
+       "pct": 24,
+       "guide": false
+      },
+      {
+       "en": "Deadly Resolve",
+       "zh": "致死決意",
+       "pct": 22,
+       "guide": false
+      },
+      {
+       "en": "Ancestral Call I",
+       "zh": "先祖怒嚎 I",
+       "pct": 19,
+       "guide": false
+      },
+      {
+       "en": "Combo Finisher II",
+       "zh": "連擊終結 II",
+       "pct": 12,
+       "guide": false
+      }
+     ]
+    }
+   ],
+   "guideOnly": [
+    {
+     "en": "Rapid Attacks I",
+     "zh": "疾速攻擊 I"
+    },
+    {
+     "en": "Rage I",
+     "zh": "盛怒 I"
+    },
+    {
+     "en": "Magnified Area I",
+     "zh": "增幅光環 I"
+    }
+   ]
   }
  ],
  "campaign": [
